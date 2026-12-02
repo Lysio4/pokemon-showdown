@@ -1788,6 +1788,10 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 		desc: "This Pokemon's Speed is raised by 1 stage at the end of each full turn it has been on the field.",
 		shortDesc: "This Pokemon's Speed is raised 1 stage at the end of each full turn on the field.",
 	},
+	specialorder: {
+		name: "Special Order",
+		shortDesc: "On switch-in, this Pokemon's Sp. Atk is raised by 1 stage.",
+	},
 	spicyspray: {
 		name: "Spicy Spray",
 		shortDesc: "If this Pokemon is hit by an attack, the attacker becomes burned.",
@@ -1803,6 +1807,10 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 	stalwart: {
 		name: "Stalwart",
 		shortDesc: "This Pokemon's moves cannot be redirected to a different target by any effect.",
+		champions: {
+			desc: "This Pokemon's moves ignore substitutes and cannot be redirected to a different target by any effect.",
+			shortDesc: "This Pokemon's moves ignore substitutes and cannot be redirected by any effect.",
+		},
 	},
 	stamina: {
 		name: "Stamina",
@@ -2079,6 +2087,10 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 		name: "Toxic Boost",
 		desc: "While this Pokemon is poisoned, the power of its physical attacks is multiplied by 1.5.",
 		shortDesc: "While this Pokemon is poisoned, its physical attacks have 1.5× power.",
+		champions: {
+			desc: "While this Pokemon is poisoned, the power of its physical attacks is multiplied by 2.",
+			shortDesc: "While this Pokemon is poisoned, its physical attacks have 2× power.",
+		},
 	},
 	toxicchain: {
 		name: "Toxic Chain",

@@ -1428,6 +1428,10 @@ export const FormatsData: { [k: string]: SpeciesFormatsData; } = {
 	grovyle: {
 		tier: "NFE",
 	},
+	grovyletimehero: {
+		tier: "UU",
+		doublesTier: "DUU",
+	},
 	sceptile: {
 		tier: "NU",
 		doublesTier: "DUU",

@@ -7887,8 +7887,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	lightningassault: {
 		name: "Lightning Assault",
-		desc: "The power of this move depends on (user's current Speed / target's current Speed), rounded down. Power is equal to 150 if the result is 4 or more, 120 if 3, 80 if 2, 60 if 1, 40 if less than 1. If the target's current Speed is 0, this move's power is 40.",
-		shortDesc: "More power the faster the user is than the target.",
+		desc: "Damage is calculated using the user's Speed stat as its Attack, including stat stage changes. Other effects that modify the Attack stat are used as normal.",
+		shortDesc: "Uses user's Spe stat as Atk in damage calculation.",
 	},
 	conversionz: {
 		name: "Conversion-Z",

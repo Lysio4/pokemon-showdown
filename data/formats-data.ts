@@ -6310,6 +6310,10 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 		isNonstandard: "Custom",
 		tier: "Illegal",
 	},
+	grovyletimehero: {
+		isNonstandard: "Custom",
+		tier: "Illegal",
+	},
 	sableyeunova: {
 		isNonstandard: "Custom",
 		tier: "Illegal",

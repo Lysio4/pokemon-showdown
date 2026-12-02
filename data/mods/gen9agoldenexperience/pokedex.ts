@@ -500,6 +500,11 @@ export const Pokedex: {[k: string]: ModdedSpeciesData;} = {
 		abilities: { 0: "Natural Cure", H: "Sands of Time" },
 	},
 	// Gen 3 :
+	grovyle: {
+		inherit: true,
+		otherFormes: ["Grovyle-Time-Hero"],
+		formeOrder: ["Grovyle", "Grovyle-Time-Hero"],
+	},
 	sceptilemega: {
 		inherit: true,
 		abilities: { 0: "Regenerator" },

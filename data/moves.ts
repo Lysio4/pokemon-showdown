@@ -22197,27 +22197,19 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	lightningassault: {
 		num: -36,
 		accuracy: 100,
-		basePower: 0,
-		basePowerCallback(pokemon, target) {
-			let ratio = Math.floor(pokemon.getStat('spe') / target.getStat('spe'));
-			if (!isFinite(ratio)) ratio = 0;
-			const bp = [40, 60, 80, 120, 150][Math.min(ratio, 4)];
-			this.debug(`${bp} bp`);
-			return bp;
-		},
+		basePower: 80,
 		category: "Physical",
 		name: "Lightning Assault",
 		pp: 10,
 		priority: 0,
 		flags: { protect: 1, mirror: 1 },
+		overrideOffensiveStat: 'spe',
 		onPrepareHit(target, source) {
 			this.attrLastMove('[still]');
 			this.add('-anim', source, "Spark", target);
 		},
 		target: "normal",
 		type: "Flying",
-		zMove: { basePower: 160 },
-		maxMove: { basePower: 130 },
 		contestType: "Cool",
 		isNonstandard: "Custom",
 	},

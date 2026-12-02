@@ -234,7 +234,7 @@ export const Pokedex: {[k: string]: ModdedSpeciesData;} = {
 		inherit: true,
 		abilities: { 0: "Volt Absorb", 1: "Tempestuous", H: "Quick Feet" },
 	},
-    flareon: {
+	flareon: {
 		inherit: true,
 		abilities: { 0: "Flash Fire", 1: "Fur Coat", H: "Ignite" },
 	},
@@ -631,13 +631,13 @@ export const Pokedex: {[k: string]: ModdedSpeciesData;} = {
 	},
 	vibrava: {
 		inherit: true,
-		abilities: { 0: "Levitate", H: "Sand Stream" },
+		abilities: { 0: "Levitate", 1: "Sand Stream", H: "Tinted Lens" },
 	},
 	flygon: {
 		inherit: true,
-		abilities: { 0: "Levitate", H: "Sand Stream" },
+		abilities: { 0: "Levitate", 1: "Sand Stream", H: "Tinted Lens" },
 		otherFormes: ["Flygon-Mega"],
-        formeOrder: ["Flygon", "Flygon-Mega"],
+		formeOrder: ["Flygon", "Flygon-Mega"],
 	},
 	cacturne: {
 		inherit: true,
@@ -695,7 +695,6 @@ export const Pokedex: {[k: string]: ModdedSpeciesData;} = {
 	},
 	armaldo: {
 		inherit: true,
-		baseStats: { hp: 75, atk: 125, def: 100, spa: 40, spd: 80, spe: 75 },
 		abilities: { 0: "Battle Armor", 1: "Hydrophilic", H: "Swift Swim" },
 	},
 	milotic: {
@@ -957,9 +956,13 @@ export const Pokedex: {[k: string]: ModdedSpeciesData;} = {
 		baseStats: { hp: 108, atk: 170, def: 105, spa: 120, spd: 95, spe: 102 },
 		abilities: { 0: "Sharpness" },
 	},
+	hippopotas: {
+		inherit: true,
+		abilities: { 0: "Sand Stream", 1: "Thick Fat", H: "Sand Force" },
+	},
 	hippowdon: {
 		inherit: true,
-		abilities: { 0: "Sand Stream", H: "Thick Fat" },
+		abilities: { 0: "Sand Stream", 1: "Thick Fat", H: "Sand Force" },
 	},
 	drapion: {
 		inherit: true,
@@ -1076,10 +1079,6 @@ export const Pokedex: {[k: string]: ModdedSpeciesData;} = {
 	palkiaorigin: {
 		inherit: true,
 		abilities: { 0: "Graviton" },
-	},
-	heatranmega: {
-		inherit: true,
-		abilities: { 0: "Water Compaction" },
 	},
 	regigigas: {
 		inherit: true,
@@ -1435,6 +1434,10 @@ export const Pokedex: {[k: string]: ModdedSpeciesData;} = {
 	hydreigon: {
 		inherit: true,
 		abilities: { 0: "Levitate", H: "Unconcerned"},
+	},
+	larvesta: {
+		inherit: true,
+		abilities: { 0: "Flame Body", 1: "Fluffy", H: "Swarm"},
 	},
 	cobalion: {
 		inherit: true,
@@ -2161,18 +2164,6 @@ export const Pokedex: {[k: string]: ModdedSpeciesData;} = {
 		inherit: true,
 		baseStats: { hp: 82, atk: 125, def: 74, spa: 55, spd: 64, spe: 100 },
 	},
-	tatsugiricurlymega: {
-		inherit: true,
-		abilities: { 0: "Supreme Overlord" },
-	},
-	tatsugiridroopymega: {
-		inherit: true,
-		abilities: { 0: "Supreme Overlord" },
-	},
-	tatsugiristretchymega: {
-		inherit: true,
-		abilities: { 0: "Supreme Overlord" },
-	},
 	dudunsparce: {
 		inherit: true,
 		baseStats: { hp: 125, atk: 100, def: 90, spa: 85, spd: 85, spe: 55 },
@@ -2199,7 +2190,7 @@ export const Pokedex: {[k: string]: ModdedSpeciesData;} = {
 	},
 	slitherwing: {
 		inherit: true,
-		abilities: { 0: "Protosynthesis", H: "Swarm" },
+		abilities: { 0: "Protosynthesis", H: "Fluffy" },
 	},
 	sandyshocks: {
 		inherit: true,

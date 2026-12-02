@@ -4872,15 +4872,15 @@ export const FormatsData: { [k: string]: SpeciesFormatsData; } = {
 		doublesTier: "DOU",
 	},
 	tatsugiricurlymega: {
-		tier: "RU",
+		tier: "OU",
 		doublesTier: "DOU",
 	},
 	tatsugiridroopymega: {
-		tier: "RU",
+		tier: "OU",
 		doublesTier: "DOU",
 	},
 	tatsugiristretchymega: {
-		tier: "RU",
+		tier: "OU",
 		doublesTier: "DOU",
 	},
 	cyclizar: {

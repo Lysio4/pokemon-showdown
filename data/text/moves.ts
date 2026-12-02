@@ -8149,6 +8149,11 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 		desc: "If the target lost HP, the user takes recoil damage equal to 33% the HP lost by the target, rounded half up, but not less than 1 HP.",
 		shortDesc: "Has 33% recoil. Usually goes first.",
 	},
+	paleoblade: {
+		name: "Paleo Blade",
+		desc: "The user recovers 1/2 the HP lost by the target, rounded half up. If Big Root is held by the user, the HP recovered is 1.3× normal, rounded half down.",
+		shortDesc: "User recovers 50% of the damage dealt.",
+	},
 	yarryarrstrike: {
 		name: "Sonic Speed Strike",
 		shortDesc: "Usually goes first.",

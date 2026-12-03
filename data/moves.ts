@@ -23584,8 +23584,29 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		target: "normal",
 		type: "Fire",
 	},
-	yarryarrstrike: {
+	darknova: {
 		num: -92,
+		accuracy: 100,
+		basePower: 100,
+		category: "Special",
+		name: "Dark Nova",
+		pp: 5,
+		priority: 0,
+		flags: { protect: 1, mirror: 1 },
+		onModifyMove(move, pokemon) {
+			if (pokemon.getStat('atk', false, true) > pokemon.getStat('spa', false, true)) move.category = 'Physical';
+		},
+		onPrepareHit(target, source) {
+			this.attrLastMove('[still]');
+			this.add('-anim', source, "Dark Void", target);
+		},
+		ignoreAbility: true,
+		target: "normal",
+		type: "Dark",
+		contestType: "Cool",
+	},
+	yarryarrstrike: {
+		num: -93,
 		accuracy: true,
 		basePower: 130,
 		category: "Physical",
@@ -23604,7 +23625,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		isNonstandard: "Custom",
 	},
 	gigabbouncysplash: {
-		num: -93,
+		num: -94,
 		accuracy: true,
 		basePower: 180,
 		category: "Physical",
@@ -23623,7 +23644,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		isNonstandard: "Custom",
 	},
 	ultrahunterfang: {
-		num: -94,
+		num: -95,
 		accuracy: true,
 		basePower: 0,
 		category: "Physical",
@@ -23649,7 +23670,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		isNonstandard: "Custom",
 	},
 	veryhighvoltagebeam: {
-		num: -95,
+		num: -96,
 		accuracy: true,
 		basePower: 180,
 		category: "Special",
@@ -23677,7 +23698,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		isNonstandard: "Custom",
 	},
 	bigfishblast: {
-		num: -96,
+		num: -97,
 		accuracy: true,
 		basePower: 180,
 		category: "Special",
@@ -23696,7 +23717,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		isNonstandard: "Custom",
 	},
 	voltelectroslam: {
-		num: -97,
+		num: -98,
 		accuracy: true,
 		basePower: 150,
 		category: "Physical",

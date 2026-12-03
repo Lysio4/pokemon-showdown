@@ -1026,6 +1026,14 @@ export const FormatsData: { [k: string]: SpeciesFormatsData; } = {
 		tier: "Uber",
 		doublesTier: "DUber",
 	},
+	mewtwoshadow: {
+		tier: "Uber",
+		doublesTier: "DUber",
+	},
+	mewtwoshadowmegax: {
+		tier: "Uber",
+		doublesTier: "DUber",
+	},
 	mew: {
 		tier: "UU",
 		doublesTier: "DOU",

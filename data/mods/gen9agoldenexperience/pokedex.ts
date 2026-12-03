@@ -273,6 +273,8 @@ export const Pokedex: {[k: string]: ModdedSpeciesData;} = {
 	mewtwo: {
 		inherit: true,
 		abilities: { 0: "Pressure", H: "Berserk" },
+		otherFormes: ["Mewtwo-Mega-X", "Mewtwo-Mega-Y", "Mewtwo-Shadow", "Mewtwo-Shadow-Mega-X"],
+		formeOrder: ["Mewtwo", "Mewtwo-Mega-X", "Mewtwo-Mega-Y", "Mewtwo-Shadow", "Mewtwo-Shadow-Mega-X"],
 	},
 	mewtwomegax: {
 		inherit: true,

@@ -8158,6 +8158,11 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 		desc: "The user recovers 1/2 the HP lost by the target, rounded half up. If Big Root is held by the user, the HP recovered is 1.3× normal, rounded half down.",
 		shortDesc: "User recovers 50% of the damage dealt.",
 	},
+	darknova: {
+		name: "Dark Nova",
+		desc: "This move becomes a physical attack if the user's Attack is greater than its Special Attack, including stat stage changes. This move and its effects ignore the Abilities of other Pokemon.",
+		shortDesc: "Physical if user's Atk > Sp. Atk. Ignores Abilities.",
+	},
 	yarryarrstrike: {
 		name: "Sonic Speed Strike",
 		shortDesc: "Usually goes first.",

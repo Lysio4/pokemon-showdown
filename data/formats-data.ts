@@ -6278,6 +6278,14 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 		isNonstandard: "Custom",
 		tier: "Illegal",
 	},
+	mewtwoshadow: {
+		isNonstandard: "Custom",
+		tier: "Illegal",
+	},
+	mewtwoshadowmegax: {
+		isNonstandard: "Custom",
+		tier: "Illegal",
+	},
 	typhlosionmega: {
 		isNonstandard: "Custom",
 		tier: "Illegal",

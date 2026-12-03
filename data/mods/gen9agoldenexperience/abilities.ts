@@ -11,6 +11,11 @@ export const Abilities: { [abilityid: string]: ModdedAbilityData; } = {
 		inherit: true,
 		shortDesc: "This Pokemon cannot be prevented from choosing to switch out by any effect.",
 	},
+	toxicboost: {
+		inherit: true,
+		desc: "While this Pokemon is poisoned, the power of its physical attacks is multiplied by 2.",
+		shortDesc: "While this Pokemon is poisoned, its physical attacks have 2× power.",
+	},
 	unseenfist: {
 		inherit: true,
 		shortDesc: "This Pokemon's contact moves ignore a target's protection and deal 1/4 the usual damage.",
@@ -741,28 +746,6 @@ export const Abilities: { [abilityid: string]: ModdedAbilityData; } = {
 		},
 		desc: "This Pokemon gets a new type to match the active Terrain when this Pokemon acquires this Ability, or whenever a Terrain begins. Electric type during Electric Terrain, Grass type during Grassy Terrain, Fairy type during Misty Terrain, Psychic type during Psychic Terrain, and Fighting type during Chakra Terrain. If this Ability is acquired without an active Terrain, or a Terrain ends, this Pokemon's types become the original types for its species.",
 		shortDesc: "This Pokemon gets a new type to match the Terrain. Type reverts when Terrain ends.",
-	},
-	toxicboost: {
-		inherit: true,
-		modded: true, // this makes its description display in Data Mod
-		onDamagePriority: 1,
-		onDamage(damage, target, source, effect) {
-			if (effect.id === 'psn' || effect.id === 'tox') {
-				return false;
-			}
-		},
-		shortDesc: "1.5x Attack while poisoned; Immune to poison status damage.",
-	},
-	flareboost: {
-		inherit: true,
-		modded: true, // this makes its description display in Data Mod
-		onDamagePriority: 1,
-		onDamage(damage, target, source, effect) {
-			if (effect.id === 'brn') {
-				return false;
-			}
-		},
-		shortDesc: "1.5x SpA while burned; Immune to burn damage.",
 	},
 	zenmode: {
 		inherit: true,

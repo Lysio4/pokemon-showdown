@@ -635,6 +635,12 @@ export const Moves: { [k: string]: ModdedMoveData; } = {
 		desc: "The user recovers 1/2 the HP lost by the target, rounded half up. If Big Root is held by the user, the HP recovered is 1.3× normal, rounded half down.",
 		shortDesc: "User recovers 50% of the damage dealt.",
 	},
+	darknova: {
+		inherit: true,
+		isNonstandard: null,
+		desc: "This move becomes a physical attack if the user's Attack is greater than its Special Attack, including stat stage changes. This move and its effects ignore the Abilities of other Pokemon.",
+		shortDesc: "Physical if user's Atk > Sp. Atk. Ignores Abilities.",
+	},
 	yarryarrstrike: {
 		inherit: true,
 		isNonstandard: null,
@@ -1317,6 +1323,28 @@ export const Moves: { [k: string]: ModdedMoveData; } = {
 		inherit: true,
 		onModifyMove(move, pokemon) {
 			if (pokemon.hasAbility('psychicprowess')) move.boosts = {spa: 2, spd: 2};
+		},
+	},
+	// Grovyle-Time-Hero
+	dig: {
+		inherit: true,
+		basePowerCallback(pokemon, target, move) {
+			if (pokemon.species.name === 'Grovyle-Time-Hero') {
+				return move.basePower + 40;
+				}
+				return move.basePower;
+		},
+		onTryMove(attacker, defender, move) {
+			if (attacker.removeVolatile(move.id)) {
+				return;
+			}
+			this.add('-prepare', attacker, move.name);
+			if (attacker.species.name === 'Grovyle-Time-Hero') this.boost({ atk: 1 }, attacker, attacker, move);
+			if (!this.runEvent('ChargeMove', attacker, defender, move)) {
+				return;
+			}
+			attacker.addVolatile('twoturnmove', defender);
+			return null;
 		},
 	},
 };

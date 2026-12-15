@@ -324,4 +324,14 @@ export const TagsText: { [id: string]: TagText } = {
 	maxpp: {
 		name: "Max PP",
 	},
+
+	// custom
+	tail: {
+		name: "Tail",
+		desc: "Has +1 priority with Whiplash.",
+	},
+	kick: {
+		name: "Kick",
+		desc: "Boosted 1.2x by Striker.",
+	},
 };

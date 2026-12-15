@@ -152,12 +152,10 @@ export const Tags: { [id: IDEntry]: TagData } = {
 	// AGE flags
 	tail: {
 		name: "Tail",
-		desc: "Has +1 priority with Whiplash.",
 		moveFilter: move => 'tail' in move.flags,
 	},
 	kick: {
 		name: "Kick",
-		desc: "Boosted 1.2x by Striker.",
 		moveFilter: move => 'kick' in move.flags,
 	},
 
@@ -268,7 +266,7 @@ export const Tags: { [id: IDEntry]: TagData } = {
 	},
 	dtouhoutier: {
 		name: "DTouhou Tier",
-		speciesFilter: species => species.doublesTier === 'DToho',
+		speciesFilter: species => species.doublesTier === 'Toho',
 	},
 
 	// Nat Dex tiers

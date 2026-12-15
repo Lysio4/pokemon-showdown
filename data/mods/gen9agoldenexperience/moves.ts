@@ -4,6 +4,41 @@ export const Moves: { [k: string]: ModdedMoveData; } = {
 		inherit: true,
 		isNonstandard: null,
 	},
+	// champions text
+	ironhead: {
+		inherit: true,
+		name: "Iron Head",
+		desc: "Has a 20% chance to make the target flinch.",
+		shortDesc: "20% chance to make the target flinch.",
+	},
+	makeitrain: {
+		inherit: true,
+		name: "Make It Rain",
+		desc: "Lowers the user's Special Attack by 2 stages.",
+		shortDesc: "Lowers the user's Sp. Atk by 2. Hits foe(s).",
+	},
+	milkdrink: {
+		inherit: true,
+		shortDesc: "Restores 1/2 of the max HP of the user or an ally."
+	},
+	moonblast: {
+		inherit: true,
+		name: "Moonblast",
+		desc: "Has a 10% chance to lower the target's Special Attack by 1 stage.",
+		shortDesc: "10% chance to lower the target's Sp. Atk by 1.",
+	},
+	rockslide: {
+		inherit: true,
+		name: "Rock Slide",
+		desc: "Has a 20% chance to make the target flinch.",
+		shortDesc: "20% chance to make the foe(s) flinch.",
+	},
+	saltcure: {
+		inherit: true,
+		name: "Salt Cure",
+		desc: "Causes damage to the target equal to 1/16 of its maximum HP (1/8 if the target is Steel or Water type), rounded down, at the end of each turn during effect. This effect ends when the target is no longer active.",
+		shortDesc: "Deals 1/16 max HP each turn; 1/8 on Steel, Water.",
+	},
 	// new moves
 	tentacatch: {
 		inherit: true,
@@ -975,10 +1010,6 @@ export const Moves: { [k: string]: ModdedMoveData; } = {
 		},
 		desc: "Each Pokemon on the user's side restores 1/4 of its maximum HP, rounded half up, and has its status cured.",
 		shortDesc: "Heals the user and its allies by 1/4 their max HP, status cured.",
-	},
-	milkdrink: {
-		inherit: true,
-		shortDesc: "Restores 1/2 of the max HP of the user or an ally."
 	},
 	softboiled: {
 		inherit: true,

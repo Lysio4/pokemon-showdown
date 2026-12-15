@@ -3,6 +3,7 @@ import { consoleips } from "../../../config/config-example";
 export const Abilities: { [abilityid: string]: ModdedAbilityData; } = {
 	// champions abilities text
 	healer: {
+		inherit: true,
 		name: "Healer",
 		desc: "50% chance this Pokemon's ally has its non-volatile status condition cured at the end of each turn.",
 		shortDesc: "50% chance this Pokemon's ally has its status cured at the end of each turn.",
@@ -10,6 +11,11 @@ export const Abilities: { [abilityid: string]: ModdedAbilityData; } = {
 	runaway: {
 		inherit: true,
 		shortDesc: "This Pokemon cannot be prevented from choosing to switch out by any effect.",
+	},
+	stalwart: {
+		inherit: true,
+		desc: "This Pokemon's moves ignore substitutes and cannot be redirected to a different target by any effect.",
+		shortDesc: "This Pokemon's moves ignore substitutes and cannot be redirected by any effect.",
 	},
 	toxicboost: {
 		inherit: true,

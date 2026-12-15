@@ -8,15 +8,7 @@ export const Items: {[itemid: string]: ModdedItemData} = {
 		inherit: true,
 		isNonstandard: null,
 	},
-	heatranite: {
-		inherit: true,
-		isNonstandard: null,
-	},
 	magearnite: {
-		inherit: true,
-		isNonstandard: null,
-	},
-	tatsugirinite: {
 		inherit: true,
 		isNonstandard: null,
 	},

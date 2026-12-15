@@ -1049,7 +1049,7 @@ export const FormatsData: { [k: string]: SpeciesFormatsData; } = {
 		doublesTier: "DUU",
 	},
 	meganiummega: {
-		tier: "UU",
+		tier: "OU",
 		doublesTier: "DUU",
 	},
 	cyndaquil: {
@@ -1949,7 +1949,7 @@ export const FormatsData: { [k: string]: SpeciesFormatsData; } = {
 		doublesTier: "DUU",
 	},
 	absolmegaz: {
-		tier: "UUBL",
+		tier: "OU",
 		doublesTier: "DUU",
 	},
 	snorunt: {
@@ -4467,7 +4467,7 @@ export const FormatsData: { [k: string]: SpeciesFormatsData; } = {
 		tier: "NFE",
 	},
 	hatterene: {
-		tier: "OU",
+		tier: "UU",
 		doublesTier: "DOU",
 	},
 	hatterenegmax: {
@@ -4830,7 +4830,7 @@ export const FormatsData: { [k: string]: SpeciesFormatsData; } = {
 		doublesTier: "DUU",
 	},
 	scovillainmega: {
-		tier: "RU",
+		tier: "OU",
 		doublesTier: "DOU",
 	},
 	tadbulb: {

@@ -238,8 +238,13 @@ export const Pokedex: {[k: string]: ModdedSpeciesData;} = {
 		inherit: true,
 		abilities: { 0: "Flash Fire", 1: "Fur Coat", H: "Ignite" },
 	},
+	omastar: {
+		inherit: true,
+		baseStats: { hp: 70, atk: 45, def: 125, spa: 115, spd: 85, spe: 55 },
+	},
 	kabutops: {
 		inherit: true,
+		baseStats: { hp: 60, atk: 125, def: 105, spa: 45, spd: 70, spe: 90 },
 		abilities: { 0: "Swift Swim", 1: "Sharpness", H: "Weak Armor" },
 	},
 	snorlax: {

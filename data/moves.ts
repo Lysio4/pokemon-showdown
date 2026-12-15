@@ -23565,7 +23565,24 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		contestType: "Cool",
 		isNonstandard: "Custom",
 	},
-	// WIP
+	paleotentacles: {
+		num: -90,
+		accuracy: 100,
+		basePower: 35,
+		category: "Special",
+		name: "Paleo Tentacles",
+		pp: 10,
+		priority: 0,
+		flags: { protect: 1, reflectable: 1, mirror: 1, contact: 1 },
+		volatileStatus: 'partiallytrapped',
+		onHit(target, source) {
+			if (target.hasType('Grass')) return null;
+			target.addVolatile('leechseed', source);
+		},
+		target: "normal",
+		type: "Grass",
+		contestType: "Clever",
+	},
 	paleoblade: {
 		num: -91,
 		accuracy: 100,

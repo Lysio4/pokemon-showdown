@@ -629,6 +629,12 @@ export const Moves: { [k: string]: ModdedMoveData; } = {
 		desc: "If the target lost HP, the user takes recoil damage equal to 33% the HP lost by the target, rounded half up, but not less than 1 HP.",
 		shortDesc: "Has 33% recoil. Usually goes first.",
 	},
+	paleotentacles: {
+		inherit: true,
+		isNonstandard: null,
+		desc: "Prevents the target from switching for four or five turns (seven turns if the user is holding Grip Claw). Causes damage to the target equal to 1/8 of its maximum HP (1/6 if the user is holding Binding Band), rounded down, at the end of each turn during effect. The target can still switch out if it is holding Shed Shell or uses Baton Pass, Flip Turn, Parting Shot, Shed Tail, Teleport, U-turn, or Volt Switch. The effect ends if either the user or the target leaves the field, or if the target uses Mortal Spin, Rapid Spin, or Substitute successfully. This effect is not stackable or reset by using this or another binding move. This Pokemon summons Leech Seed on the foe.",
+		shortDesc: "Traps and damages the target for 4-5 turns. Summons Leech Seed.",
+	},
 	paleoblade: {
 		inherit: true,
 		isNonstandard: null,

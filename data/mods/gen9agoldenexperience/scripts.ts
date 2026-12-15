@@ -891,7 +891,6 @@ export const Scripts: ModdedBattleScriptsData = {
     this.modData('Learnsets', 'koffing').learnset.recover = ['9L1'];
     this.modData('Learnsets', 'weezing').learnset.recover = ['9L1'];
 	 this.modData('Learnsets', 'weezinggalar').learnset.recover = ['9L1'];
-	 delete this.modData('Learnsets', 'kangaskhan').learnset.seismictoss;
     this.modData('Learnsets', 'pinsir').learnset.megahorn = ['9L1'];
     this.modData('Learnsets', 'taurospaldeacombat').learnset.slackoff = ['9L1'];
     this.modData('Learnsets', 'taurospaldeaaqua').learnset.slackoff = ['9L1'];

@@ -440,7 +440,7 @@ export const FormatsData: { [k: string]: SpeciesFormatsData; } = {
 		doublesTier: "DUU",
 	},
 	alakazammega: {
-		tier: "Uber",
+		tier: "OU",
 		doublesTier: "DUU",
 	},
 	machop: {
@@ -4105,7 +4105,7 @@ export const FormatsData: { [k: string]: SpeciesFormatsData; } = {
 		tier: "NFE",
 	},
 	solgaleo: {
-		tier: "Uber",
+		tier: "OU",
 		doublesTier: "DUber",
 	},
 	lunala: {
@@ -4596,7 +4596,7 @@ export const FormatsData: { [k: string]: SpeciesFormatsData; } = {
 		doublesTier: "DUber",
 	},
 	zamazentacrowned: {
-		tier: "Uber",
+		tier: "OU",
 		doublesTier: "DUber",
 	},
 	eternatus: {
@@ -4809,7 +4809,7 @@ export const FormatsData: { [k: string]: SpeciesFormatsData; } = {
 		tier: "LC",
 	},
 	palafin: {
-		tier: "Uber",
+		tier: "OU",
 		doublesTier: "DUU",
 	},
 	smoliv: {

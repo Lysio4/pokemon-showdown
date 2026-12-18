@@ -994,7 +994,7 @@ export const Abilities: { [abilityid: string]: ModdedAbilityData; } = {
 		},
 		shortDesc: "This Pokemon can only use status moves every other turn. Its contact moves ignore a target's protection and deal 1/4 the usual damage.",
 	},
-	fullmetalbody: {
+	/*fullmetalbody: {
 		inherit: true,
 		modded: true, // this makes its description display in Data Mod
 		onTryHit(target, source, move) {
@@ -1023,7 +1023,7 @@ export const Abilities: { [abilityid: string]: ModdedAbilityData; } = {
 			}
 		},
 		shortDesc: "If this Pokemon is at full HP, damage taken from attacks is halved. Prevents other Pokemon from lowering this Pokemon's stat stages.",
-	},
+	},*/
 	arenatrap: {
 		inherit: true,
 		modded: true, // this makes its description display in Data Mod

@@ -1112,8 +1112,8 @@ export const Abilities: { [abilityid: string]: ModdedAbilityData; } = {
 				return this.chainModify(2);
 			}
 		},
-		desc: "While this Pokemon is burned, the power of its special attacks is multiplied by 1.5.",
-		shortDesc: "While this Pokemon is burned, its special attacks have 1.5× power.",
+		desc: "While this Pokemon is burned, the power of its special attacks is multiplied by 2.",
+		shortDesc: "While this Pokemon is burned, its special attacks have 2× power.",
 	},
 	pastelveil: {
 		inherit: true,

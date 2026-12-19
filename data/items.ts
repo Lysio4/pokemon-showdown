@@ -8853,7 +8853,6 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 	},
 	identitycard: {
 		name: "Identity Card",
-		shortDesc: "Holder's typing cannot be changed by any move.",
 		// Edited in scripts.ts
 		num: -48,
 		gen: 9,
@@ -8874,7 +8873,6 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		boosts: {
 			atk: 1,
 		},
-		desc: "If holder is Tropius or Sautropius, raises holder's Attack by 1 stage, and on switch-in, this Pokemon avoids all hazards. Single use.",
 		itemUser: ["Tropius", "Sautropius"],
 		num: -49,
 		gen: 9,
@@ -8884,7 +8882,6 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		name: "Antic Amulet",
 		num: -50,
 		gen: 9,
-		shortDesc: "Sigilyph: all abilities active at once, cannot have its abilities changed.",
 		onStart(target) {
 			if (target.baseSpecies.baseSpecies != 'Sigilyph') return;
 			this.add('-item', target, 'Antic Amulet');
@@ -8922,7 +8919,6 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		itemUser: ["Raticate-Alola", "Piratcy"],
 		num: -51,
 		gen: 9,
-		shortDesc: "If held by a Raticate-Alola or a Piratcy with Sucker Punch, it can use Yarr Yarr Strike.",
 		isNonstandard: "Custom",
 	},
 	gyaradosiumz: {
@@ -8934,7 +8930,6 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		itemUser: ["Gyarados"],
 		num: -52,
 		gen: 9,
-		shortDesc: "If held by a Gyarados with Bounce, it can use Giga Bouncy Splash.",
 		isNonstandard: "Custom",
 	},
 	gumshiumz: {
@@ -8946,7 +8941,6 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		itemUser: ["Gumshoos"],
 		num: -53,
 		gen: 9,
-		shortDesc: "If held by a Gumshoos with Super Fang, it can use Ultra Hunter Fang.",
 		isNonstandard: "Custom",
 	},
 	vikavoltiumz: {
@@ -8958,7 +8952,6 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		itemUser: ["Vikavolt"],
 		num: -54,
 		gen: 9,
-		shortDesc: "If held by a Vikavolt with Zap Cannon, it can use Very High Voltage Beam.",
 		isNonstandard: "Custom",
 	},
 	wishiwashiumz: {
@@ -8970,7 +8963,6 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		itemUser: ["Wishiwashi", "Wishiwashi-School"],
 		num: -55,
 		gen: 9,
-		shortDesc: "If held by a Wishiwashi with Hydro Pump, it can use Big Fish Blast.",
 		isNonstandard: "Custom",
 	},
 	togedemariumz: {

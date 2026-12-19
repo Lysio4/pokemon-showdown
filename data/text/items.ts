@@ -2759,6 +2759,38 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 		shortDesc: "If held by a Toucannon, this item allows it to Mega Evolve in battle.",
 	},
 	// WIP
+	identitycard: {
+		name: "Identity Card",
+		shortDesc: "Holder's typing cannot be changed by any move.",
+	},
+	bananapeel: {
+		name: "Banana Peel",
+		shortDesc: "If holder is Tropius or Sautropius, raises holder's Attack by 1 stage, and on switch-in, this Pokemon avoids all hazards. Single use.",
+	},
+	anticamulet: {
+		name: "Antic Amulet",
+		shortDesc: "Sigilyph: all abilities active at once, cannot have its abilities changed.",
+	},
+	alopiratiumz: {
+		name: "Alopiratium Z",
+		shortDesc: "If held by a Raticate-Alola or a Piratcy with Sucker Punch, it can use Yarr Yarr Strike.",
+	},
+	gyaradosiumz: {
+		name: "Gyaradosium Z",
+		shortDesc: "If held by a Gyarados with Bounce, it can use Giga Bouncy Splash.",
+	},
+	gumshiumz: {
+		name: "Gumshium Z",
+		shortDesc: "If held by a Gumshoos with Super Fang, it can use Ultra Hunter Fang.",
+	},
+	vikavoltiumz: {
+		name: "Vikavoltium Z",
+		shortDesc: "If held by a Vikavolt with Zap Cannon, it can use Very High Voltage Beam.",
+	},
+	wishiwashiumz: {
+		name: "Wishiwashium Z",
+		shortDesc: "If held by a Wishiwashi with Hydro Pump, it can use Big Fish Blast.",
+	},
 	togedemariumz: {
 		name: "Togedemarium Z",
 		shortDesc: "If held by a Togedemaru with Fickle Beam, it can use Volt Electro Slam.",

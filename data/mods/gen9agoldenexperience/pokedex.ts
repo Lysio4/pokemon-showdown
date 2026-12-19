@@ -93,7 +93,7 @@ export const Pokedex: {[k: string]: ModdedSpeciesData;} = {
 	},
 	poliwrath: {
 		inherit: true,
-		baseStats: {hp: 90, atk: 100, def: 100, spa: 60, spd: 100, spe: 70},
+		baseStats: { hp: 90, atk: 100, def: 100, spa: 60, spd: 100, spe: 70 },
 	},
 	machamp: {
 		inherit: true,
@@ -120,7 +120,7 @@ export const Pokedex: {[k: string]: ModdedSpeciesData;} = {
 	rapidashgalar: {
 		inherit: true,
 		baseStats: { hp: 65, atk: 110, def: 70, spa: 90, spd: 80, spe: 105 },
-		abilities: { 0: "Psychic Surge", 1: "Pastel Veil", H: "Pixilate" },
+		abilities: { 0: "Pixilate", 1: "Pastel Veil", H: "Anticipation" },
 	},
 	slowbro: {
 		inherit: true,
@@ -129,7 +129,7 @@ export const Pokedex: {[k: string]: ModdedSpeciesData;} = {
 	},
 	slowbromega: {
 		inherit: true,
-		abilities: {0: "Comatose"},
+		abilities: { 0: "Comatose" },
 	},
 	doduo: {
 		inherit: true,
@@ -159,7 +159,6 @@ export const Pokedex: {[k: string]: ModdedSpeciesData;} = {
 	kingler: {
 		inherit: true,
 		baseStats: { hp: 100, atk: 130, def: 115, spa: 50, spd: 50, spe: 50 },
-		abilities: { 0: "Hyper Cutter", 1: "Huge Clamp", H: "Sheer Force" },
 	},
 	hypno: {
 		inherit: true,
@@ -1653,16 +1652,16 @@ export const Pokedex: {[k: string]: ModdedSpeciesData;} = {
 	},
 	decidueyehisui: {
 		inherit: true,
-		baseStats: {hp: 88, atk: 117, def: 95, spa: 70, spd: 100, spe: 60},
+		baseStats: { hp: 88, atk: 117, def: 95, spa: 70, spd: 100, spe: 60 },
 	},
 	toucannon: {
 		inherit: true,
-		baseStats: {hp: 95, atk: 110, def: 80, spa: 85, spd: 80, spe: 60},
-		abilities: {0: "Flare Boost", 1: "Skill Link", H: "Sheer Force"},
+		otherFormes: ["Toucannon-Mega"],
+		formeOrder: ["Toucannon", "Toucannon-Mega"],
 	},
 	gumshoos: {
 		inherit: true,
-		baseStats: {hp: 88, atk: 130, def: 80, spa: 55, spd: 80, spe: 45},
+		baseStats: { hp: 88, atk: 130, def: 80, spa: 55, spd: 80, spe: 45 },
 	},
 	grubbin: {
 		inherit: true,
@@ -1670,28 +1669,28 @@ export const Pokedex: {[k: string]: ModdedSpeciesData;} = {
 	},
 	charjabug: {
 		inherit: true,
-		abilities: {0: "Battery", H: "Volt Absorb"},
+		abilities: { 0: "Battery", H: "Volt Absorb" },
 	},
 	vikavolt: {
 		inherit: true,
-		baseStats: {hp: 77, atk: 60, def: 90, spa: 145, spd: 75, spe: 63},
-		abilities: {0: "Levitate", H: "Speed Boost"},
+		baseStats: { hp: 77, atk: 60, def: 90, spa: 145, spd: 75, spe: 63 },
+		abilities: { 0: "Levitate", H: "Speed Boost"},
 	},
 	oricorio: {
 		inherit: true,
-		baseStats: {hp: 75, atk: 70, def: 70, spa: 108, spd: 70, spe: 103},
+		baseStats: { hp: 75, atk: 70, def: 70, spa: 108, spd: 70, spe: 103 },
 	},
 	oricoriopompom: {
 		inherit: true,
-		baseStats: {hp: 75, atk: 70, def: 70, spa: 108, spd: 70, spe: 103},
+		baseStats: { hp: 75, atk: 70, def: 70, spa: 108, spd: 70, spe: 103 },
 	},
 	oricoriopau: {
 		inherit: true,
-		baseStats: {hp: 75, atk: 70, def: 70, spa: 108, spd: 70, spe: 103},
+		baseStats: { hp: 75, atk: 70, def: 70, spa: 108, spd: 70, spe: 103 },
 	},
 	oricoriosensu: {
 		inherit: true,
-		baseStats: {hp: 75, atk: 70, def: 70, spa: 108, spd: 70, spe: 103},
+		baseStats: { hp: 75, atk: 70, def: 70, spa: 108, spd: 70, spe: 103 },
 	},
 	ribombee: {
 		inherit: true,

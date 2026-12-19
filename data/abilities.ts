@@ -7357,21 +7357,7 @@ export const Abilities: import('../sim/dex-abilities').AbilityDataTable = {
 		num: -79,
 		isNonstandard: "Custom",
 	},
-	hugeclamp: {
-		onModifyAtkPriority: 6,
-		onModifyAtk(pokemon) {
-			return this.chainModify(1.5);
-		},
-		onModifySpePriority: 6,
-		onModifySpe(pokemon) {
-			return this.chainModify(0.5);
-		},
-		name: "Huge Clamp",
-		rating: 1.5,
-		num: -80,
-		isNonstandard: "Custom",
-	},
-   	healingecho: {
+   healingecho: {
 		onAfterMove(source, target, move) {
 			if (!move.flags['sound']) return;
 			this.add('-activate', source, 'ability: Healing Echo');
@@ -7379,9 +7365,9 @@ export const Abilities: import('../sim/dex-abilities').AbilityDataTable = {
 		},
 		// airborneness implemented in sim/pokemon.js:Pokemon#isGrounded
 		flags: {},
-	    name: "Healing Echo",
+	   name: "Healing Echo",
 		rating: 3,
-		num: -81,
+		num: -80,
 		isNonstandard: "Custom",
 	},
 	mightyhorn: {
@@ -7403,7 +7389,7 @@ export const Abilities: import('../sim/dex-abilities').AbilityDataTable = {
 		flags: {},
 		name: "Mighty Horn",
 		rating: 3,
-		num: -82,
+		num: -81,
 		isNonstandard: "Custom",
 	},
 	petrify: {
@@ -7424,7 +7410,7 @@ export const Abilities: import('../sim/dex-abilities').AbilityDataTable = {
 		flags: {},
 		name: "Petrify",
 		rating: 4,
-		num: -83,
+		num: -82,
 		isNonstandard: "Custom",
 	},
 	muddyland: {
@@ -7435,11 +7421,11 @@ export const Abilities: import('../sim/dex-abilities').AbilityDataTable = {
 		},
 		name: "Muddy Land",
 		rating: 3.5,
-		num: -84,
+		num: -83,
 		isNonstandard: "Custom",
 	},
 	aerodynamism: {
-		num: -85,
+		num: -84,
 		name: "Aerodynamism",
 		onImmunity(type, pokemon) {
 			if (type === 'sandstorm') return false;
@@ -7461,7 +7447,7 @@ export const Abilities: import('../sim/dex-abilities').AbilityDataTable = {
 		isNonstandard: "Custom",
 	},
 	sandsoftime: {
-		num: -86,
+		num: -85,
 		onImmunity(type, pokemon) {
 			if (type === 'sandstorm') return false;
 		},
@@ -7499,11 +7485,11 @@ export const Abilities: import('../sim/dex-abilities').AbilityDataTable = {
 		flags: { failroleplay: 1, noreceiver: 1, noentrain: 1, notrace: 1, failskillswap: 1, cantsuppress: 1 },
 		name: "Megazord",
 		rating: 4.5,
-		num: -87,
+		num: -86,
 		isNonstandard: "Custom",
 	},
 	masquerade: {
-		num: -88,
+		num: -87,
 		onUpdate(pokemon) {
 			if (!pokemon.isStarted || this.effectState.gaveUp || pokemon.volatiles['masquerade']) return;
 			pokemon.addVolatile('masquerade');
@@ -7555,7 +7541,7 @@ export const Abilities: import('../sim/dex-abilities').AbilityDataTable = {
 		onStart(pokemon) {
 			for (const target of pokemon.adjacentFoes()) {
 				if (target !== pokemon && target.hp) {
-					this.actions.useMove('futuresight', this.effectState.target); 
+					this.actions.useMove('futuresight', this.effectState.target);
 				}
 			}
 		},

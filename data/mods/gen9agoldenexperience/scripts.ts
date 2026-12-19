@@ -43,6 +43,7 @@ export const Scripts: ModdedBattleScriptsData = {
 		  }
       // formes
       if (item.name === "Slowbronite" && pokemon.species.name === "Slowbro-Galar") return "Slowbro-Galar-Mega";
+      if (item.name === "Mewtwonite X" && pokemon.species.name === "Mewtwo-Shadow") return "Mewtwo-Shadow-Mega-X";
       if (item.name === "Scizorite" && pokemon.species.name === "Scizor-Galar") return "Scizor-Galar-Mega";
       if (item.name === "Sawsbuckite" && pokemon.species.id === "sawsbuck") return "Sawsbuck-Spring-Mega";
       if (item.name === "Sawsbuckite" && pokemon.species.id === "sawsbucksummer") return "Sawsbuck-Summer-Mega";
@@ -881,6 +882,7 @@ export const Scripts: ModdedBattleScriptsData = {
     this.modData('Learnsets', 'gengar').learnset.icebeam = ['9L1'];
     this.modData('Learnsets', 'gengar').learnset.jumpscare = ['9L1'];
     this.modData('Learnsets', 'gengar').learnset.partingshot = ['9L1'];
+    this.modData('Learnsets', 'kingler').learnset.megaclamp = ['9L1'];
     this.modData('Learnsets', 'exeggutor').learnset.aurasphere = ['9L1'];
     this.modData('Learnsets', 'exeggutor').learnset.focusblast = ['9L1'];
     this.modData('Learnsets', 'marowak').learnset.rockpolish = ['9L1'];
@@ -892,8 +894,12 @@ export const Scripts: ModdedBattleScriptsData = {
     this.modData('Learnsets', 'weezing').learnset.recover = ['9L1'];
 	 this.modData('Learnsets', 'weezinggalar').learnset.recover = ['9L1'];
     this.modData('Learnsets', 'pinsir').learnset.megahorn = ['9L1'];
+    this.modData('Learnsets', 'tauros').learnset.crunch = ['9L1'];
+    this.modData('Learnsets', 'taurospaldeacombat').learnset.crunch = ['9L1'];
     this.modData('Learnsets', 'taurospaldeacombat').learnset.slackoff = ['9L1'];
+    this.modData('Learnsets', 'taurospaldeaaqua').learnset.crunch = ['9L1'];
     this.modData('Learnsets', 'taurospaldeaaqua').learnset.slackoff = ['9L1'];
+    this.modData('Learnsets', 'taurospaldeablaze').learnset.crunch = ['9L1'];
     this.modData('Learnsets', 'taurospaldeablaze').learnset.slackoff = ['9L1'];
     this.modData('Learnsets', 'eevee').learnset.slackoff = ['9L1'];
     this.modData('Learnsets', 'eevee').learnset.uturn = ['9L1'];
@@ -1161,9 +1167,9 @@ export const Scripts: ModdedBattleScriptsData = {
     this.modData('Learnsets', 'glaceon').learnset.slackoff = ['9L1'];
     this.modData('Learnsets', 'glaceon').learnset.uturn = ['9L1'];
     this.modData('Learnsets', 'mamoswine').learnset.headlongrush = ['9L1'];
+    this.modData('Learnsets', 'mamoswine').learnset.icespinner = ['9L1'];
     this.modData('Learnsets', 'mamoswine').learnset.mountaingale = ['9L1'];
     this.modData('Learnsets', 'porygonz').learnset.conversionz = ['9L1'];
-    this.modData('Learnsets', 'gallade').learnset.icebeam = ['9L1'];
     this.modData('Learnsets', 'probopass').learnset.recover = ['9L1'];
     this.modData('Learnsets', 'dusknoir').learnset.recover = ['9L1'];
     this.modData('Learnsets', 'dusknoir').learnset.drainpunch = ['9L1'];
@@ -1378,6 +1384,8 @@ export const Scripts: ModdedBattleScriptsData = {
     this.modData('Learnsets', 'popplio').learnset.sonicboom = ['9L1'];
     this.modData('Learnsets', 'brionne').learnset.sonicboom = ['9L1'];
     this.modData('Learnsets', 'primarina').learnset.sonicboom = ['9L1'];
+    this.modData('Learnsets', 'toucannon').learnset.ironhead = ['9L1'];
+    this.modData('Learnsets', 'toucannon').learnset.superpower = ['9L1'];
     this.modData('Learnsets', 'gumshoos').learnset.closecombat = ['9L1'];
     this.modData('Learnsets', 'gumshoos').learnset.swordsdance = ['9L1'];
     this.modData('Learnsets', 'crabominable').learnset.hammerarm = ['9L1'];

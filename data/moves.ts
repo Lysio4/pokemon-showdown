@@ -22803,7 +22803,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		accuracy: 100,
 		basePower: 65,
 		basePowerCallback(pokemon, target, move) {
-			if (!pokemon.item || pokemon.status === 'brn') {
+			if (pokemon.status === 'brn') {
 				this.debug("BP doubled");
 				return move.basePower * 2;
 			}
@@ -23622,8 +23622,31 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		type: "Dark",
 		contestType: "Cool",
 	},
-	yarryarrstrike: {
+	megaclamp: {
 		num: -93,
+		accuracy: 100,
+		basePower: 140,
+		category: "Physical",
+		overrideDefensiveStat: 'spd',
+		name: "Mega Clamp",
+		pp: 5,
+		priority: 0,
+		flags: { protect: 1, mirror: 1, metronome: 1, cantusetwice: 1 },
+		onPrepareHit(target, source) {
+			this.attrLastMove('[still]');
+			this.add('-anim', source, "Crabhammer", target);
+		},
+		secondary: {
+			chance: 10,
+			boosts: {
+				spe: -1,
+			},
+		},
+		target: "normal",
+		type: "Water",
+	},
+	yarryarrstrike: {
+		num: -94,
 		accuracy: true,
 		basePower: 130,
 		category: "Physical",
@@ -23642,7 +23665,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		isNonstandard: "Custom",
 	},
 	gigabbouncysplash: {
-		num: -94,
+		num: -95,
 		accuracy: true,
 		basePower: 180,
 		category: "Physical",
@@ -23661,7 +23684,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		isNonstandard: "Custom",
 	},
 	ultrahunterfang: {
-		num: -95,
+		num: -96,
 		accuracy: true,
 		basePower: 0,
 		category: "Physical",
@@ -23687,7 +23710,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		isNonstandard: "Custom",
 	},
 	veryhighvoltagebeam: {
-		num: -96,
+		num: -97,
 		accuracy: true,
 		basePower: 180,
 		category: "Special",
@@ -23715,7 +23738,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		isNonstandard: "Custom",
 	},
 	bigfishblast: {
-		num: -97,
+		num: -98,
 		accuracy: true,
 		basePower: 180,
 		category: "Special",
@@ -23734,7 +23757,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		isNonstandard: "Custom",
 	},
 	voltelectroslam: {
-		num: -98,
+		num: -99,
 		accuracy: true,
 		basePower: 150,
 		category: "Physical",

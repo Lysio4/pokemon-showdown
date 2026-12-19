@@ -475,8 +475,7 @@ export const Moves: { [k: string]: ModdedMoveData; } = {
 	hindenburg: {
 		inherit: true,
 		isNonstandard: null,
-		desc: "Power doubles if the user has no held item, or if it is burned.",
-		shortDesc: "Power doubles if the user has no held item or is burned.",
+		shortDesc: "Power doubles if the user is burned.",
 	},
 	ventilation: {
 		inherit: true,
@@ -681,6 +680,12 @@ export const Moves: { [k: string]: ModdedMoveData; } = {
 		isNonstandard: null,
 		desc: "This move becomes a physical attack if the user's Attack is greater than its Special Attack, including stat stage changes. This move and its effects ignore the Abilities of other Pokemon.",
 		shortDesc: "Physical if user's Atk > Sp. Atk. Ignores Abilities.",
+	},
+	megaclamp: {
+		inherit: true,
+		isNonstandard: null,
+		desc: "Has a 10% chance to lower the target's Speed by 1 stage. Cannot be selected the turn after it's used. Deals damage to the target based on its Special Defense instead of Defense.",
+		shortDesc: "10% to lower foe's Speed by 1. Cannot be selected the turn after it's used. Damages target based on Sp. Def, not Defense.",
 	},
 	yarryarrstrike: {
 		inherit: true,

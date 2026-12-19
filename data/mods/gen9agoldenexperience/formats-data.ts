@@ -1830,7 +1830,7 @@ export const FormatsData: { [k: string]: SpeciesFormatsData; } = {
 		doublesTier: "DUU",
 	},
 	zangoose: {
-		tier: "NU",
+		tier: "RU",
 		doublesTier: "DUU",
 	},
 	seviper: {
@@ -3720,6 +3720,10 @@ export const FormatsData: { [k: string]: SpeciesFormatsData; } = {
 	},
 	toucannon: {
 		tier: "NU",
+		doublesTier: "DUU",
+	},
+	toucannonmega: {
+		tier: "OU",
 		doublesTier: "DUU",
 	},
 	yungoos: {

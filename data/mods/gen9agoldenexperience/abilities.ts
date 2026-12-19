@@ -507,11 +507,6 @@ export const Abilities: { [abilityid: string]: ModdedAbilityData; } = {
 		desc: "This Pokemon's offensive stat is doubled while using a Psychic-type attack. If a Pokemon uses a Psychic-type attack against this Pokemon, that Pokemon's offensive stat is halved when calculating the damage to this Pokemon. This Pokemon cannot be paralyzed. Gaining this Ability while paralyzed cures it. Using Amnesia also boosts this Pokémon's Special Attack by 2 stages.",
 		shortDesc: "This Pokemon's Psychic power is 2x; it can't be paralyzed; Psychic power against it is halved; Amnesia also boosts SpA by 2.",
 	},
-	hugeclamp: {
-		inherit: true,
-		isNonstandard: null,
-		shortDesc: "This Pokemon's Atk is boosted by 1.5, but its Speed is halved.",
-	},
    healingecho: {
 		inherit: true,
 		isNonstandard: null,
@@ -1108,5 +1103,39 @@ export const Abilities: { [abilityid: string]: ModdedAbilityData; } = {
 			this.effectState.counter = 3;
 		},
 		shortDesc: "On switch-in, this Pokemon's Attack and Speed are halved for 3 turns.",
+	},
+	flareboost: {
+		inherit: true,
+		modded: true, // this makes its description display in Data Mod
+		onBasePower(basePower, attacker, defender, move) {
+			if (attacker.status === 'brn' && move.category === 'Special') {
+				return this.chainModify(2);
+			}
+		},
+		desc: "While this Pokemon is burned, the power of its special attacks is multiplied by 1.5.",
+		shortDesc: "While this Pokemon is burned, its special attacks have 1.5× power.",
+	},
+	pastelveil: {
+		inherit: true,
+		modded: true, // this makes its description display in Data Mod
+		onTryHit(target, source, move) {
+			if (target !== source && move.type === 'Poison') {
+				this.add('-immune', target, '[from] ability: Pastel Veil');
+				return null;
+			}
+		},
+		onAnyRedirectTarget(target, source, source2, move) {
+			if (move.type !== 'Poison') return;
+			const redirectTarget = ['randomNormal', 'adjacentFoe'].includes(move.target) ? 'normal' : move.target;
+			if (this.validTarget(this.effectState.target, source, redirectTarget)) {
+				if (move.smartTarget) move.smartTarget = false;
+				if (this.effectState.target !== target) {
+					this.add('-activate', this.effectState.target, 'ability: Pastel Veil');
+				}
+				return this.effectState.target;
+			}
+		},
+		desc: "This Pokemon draws Poison moves to itself; Poison immunity. This Pokemon and its allies cannot be poisoned. Gaining this Ability while this Pokemon or its ally is poisoned cures them. If this Ability is being ignored during an effect that causes poison, this Pokemon is cured immediately but its ally is not.",
+		shortDesc: "This Pokemon draws Poison moves to itself; Poison immunity. This Pokemon and its allies cannot be poisoned. On switch-in, cures poisoned allies.",
 	},
 };

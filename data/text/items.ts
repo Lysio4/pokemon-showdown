@@ -2654,7 +2654,119 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 		name: "Nullify Orb",
 		shortDesc: "Nullify the holder's ability.",
 	},
+	venusauritey: {
+		name: "Venusaurite Y",
+		shortDesc: "If held by a Venusaur, this item allows it to Mega Evolve in battle.",
+	},
+	blastoisinitex: {
+		name: "Blastoisinite X",
+		shortDesc: "If held by a Blastoise, this item allows it to Mega Evolve in battle.",
+	},
+	butterfrite: {
+		name: "Butterfrite",
+		shortDesc: "If held by a Butterfree, this item allows it to Mega Evolve in battle.",
+	},
+	wigglytite: {
+		name: "Wigglytite",
+		shortDesc: "If held by a Wigglytuff, this item allows it to Mega Evolve in battle.",
+	},
+	machampite: {
+		name: "Machampite",
+		shortDesc: "If held by a Machamp, this item allows it to Mega Evolve in battle.",
+	},
+	typhlosionite: {
+		name: "Typhlosionite",
+		shortDesc: "If held by a Typhlosion, this item allows it to Mega Evolve in battle.",
+	},
+	noctowlite: {
+		name: "Noctowlite",
+		shortDesc: "If held by a Noctowl, this item allows it to Mega Evolve in battle.",
+	},
+	crobatite: {
+		name: "Crobatite",
+		shortDesc: "If held by a Crobat, this item allows it to Mega Evolve in battle.",
+	},
+	flygonite: {
+		name: "Flygonite",
+		shortDesc: "If held by a Flygon, this item allows it to Mega Evolve in battle.",
+	},
+	cacturnite: {
+		name: "Cacturnite",
+		shortDesc: "If held by a Cacturne, this item allows it to Mega Evolve in battle.",
+	},
+	castformite: {
+		name: "Castformite",
+		shortDesc: "If held by a Castform forme, this item allows it to Mega Evolve in battle.",
+	},
+	skuntankite: {
+		name: "Skuntankite",
+		shortDesc: "If held by a Skuntank, this item allows it to Mega Evolve in battle.",
+	},
+	yanmeganite: {
+		name: "Yanmeganite",
+		shortDesc: "If held by a Yanmega, this item allows it to Mega Evolve in battle.",
+	},
+	gigalite: {
+		name: "Gigalite",
+		shortDesc: "If held by a Gigalith, this item allows it to Mega Evolve in battle.",
+	},
+	krookodite: {
+		name: "Krookodite",
+		shortDesc: "If held by a Krookodile, this item allows it to Mega Evolve in battle.",
+	},
+	crustlite: {
+		name: "Crustlite",
+		shortDesc: "If held by a Crustle, this item allows it to Mega Evolve in battle.",
+	},
+	zoroarkite: {
+		name: "Zoroarkite",
+		shortDesc: "If held by a Zoroark or a Zoroark-Hisui, this item allows it to Mega Evolve in battle.",
+	},
+	sawsbuckite: {
+		name: "Sawsbuckite",
+		shortDesc: "If held by a Sawsbuck, this item allows it to Mega Evolve in battle.",
+	},
+	mienshanite: {
+		name: "Mienshanite",
+		shortDesc: "If held by a Mienshao, this item allows it to Mega Evolve in battle.",
+	},
+	clawitzerite: {
+		name: "Clawitzerite",
+		shortDesc: "If held by a Clawitzer, this item allows it to Mega Evolve in battle.",
+	},
+	tyrantrumite: {
+		name: "Tyrantrumite",
+		shortDesc: "If held by a Tyrantrum, this item allows it to Mega Evolve in battle.",
+	},
+	aurorusite: {
+		name: "Aurorusite",
+		shortDesc: "If held by a Aurorus, this item allows it to Mega Evolve in battle.",
+	},
+	klefkite: {
+		name: "Klefkite",
+		shortDesc: "If held by a Klefki, this item allows it to Mega Evolve in battle.",
+	},
+	deciduitex: {
+		name: "Deciduite X",
+		shortDesc: "If held by a Decidueye, this item allows it to Mega Evolve in battle.",
+	},
+	deciduitey: {
+		name: "Deciduite Y",
+		shortDesc: "If held by a Decidueye, this item allows it to Mega Evolve in battle.",
+	},
+	toucannonite: {
+		name: "Toucannonite",
+		shortDesc: "If held by a Toucannon, this item allows it to Mega Evolve in battle.",
+	},
 	// WIP
+	togedemariumz: {
+		name: "Togedemarium Z",
+		shortDesc: "If held by a Togedemaru with Fickle Beam, it can use Volt Electro Slam.",
+	},
+	jadeorb: {
+		name: "Jade Orb",
+		shortDesc: "If held by a Rayquaza, this item allows it to Mega Evolve in battle.",
+	},
 	noblecrest: {
 		name: "Noble Crest",
 		shortDesc: "If held by a Noble Pokemon, the holder is immune to recoil damages, can't miss its moves, and has x1.2 base power on all its moves.",

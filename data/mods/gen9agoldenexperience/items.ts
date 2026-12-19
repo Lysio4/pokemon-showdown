@@ -149,6 +149,10 @@ export const Items: {[itemid: string]: ModdedItemData} = {
 		inherit: true,
 		isNonstandard: null,
 	},
+	toucannonite: {
+		inherit: true,
+		isNonstandard: null,
+	},
 	ribombinite: {
 		inherit: true,
 		isNonstandard: null,

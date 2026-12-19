@@ -8269,7 +8269,6 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		},
 		num: -4,
 		gen: 9,
-		desc: "If held by a Venusaur, this item allows it to Mega Evolve in battle.",
 		isNonstandard: "Custom",
 	},
 	blastoisinitex: {
@@ -8282,7 +8281,6 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		},
 		num: -5,
 		gen: 9,
-		desc: "If held by a Blastoise, this item allows it to Mega Evolve in battle.",
 		isNonstandard: "Custom",
 	},
 	butterfrite: {
@@ -8295,7 +8293,6 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		},
 		num: -6,
 		gen: 9,
-		desc: "If held by a Butterfree, this item allows it to Mega Evolve in battle.",
 		isNonstandard: "Custom",
 	},
 	wigglytite: {
@@ -8308,7 +8305,6 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		},
 		num: -7,
 		gen: 9,
-		desc: "If held by a Wigglytuff, this item allows it to Mega Evolve in battle.",
 		isNonstandard: "Custom",
 	},
 	machampite: {
@@ -8321,7 +8317,6 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		},
 		num: -8,
 		gen: 9,
-		desc: "If held by a Machamp, this item allows it to Mega Evolve in battle.",
 		isNonstandard: "Custom",
 	},
 	typhlosionite: {
@@ -8334,7 +8329,6 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		},
 		num: -9,
 		gen: 9,
-		desc: "If held by a Typhlosion, this item allows it to Mega Evolve in battle.",
 		isNonstandard: "Custom",
 	},
 	noctowlite: {
@@ -8347,7 +8341,6 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		},
 		num: -10,
 		gen: 9,
-		desc: "If held by a Noctowl, this item allows it to Mega Evolve in battle.",
 		isNonstandard: "Custom",
 	},
 	crobatite: {
@@ -8360,7 +8353,6 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		},
 		num: -11,
 		gen: 9,
-		desc: "If held by a Crobat, this item allows it to Mega Evolve in battle.",
 		isNonstandard: "Custom",
 	},
 	flygonite: {
@@ -8373,7 +8365,6 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		},
 		num: -12,
 		gen: 9,
-		desc: "If held by a Flygon, this item allows it to Mega Evolve in battle.",
 		isNonstandard: "Custom",
 	},
 	cacturnite: {
@@ -8386,7 +8377,6 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		},
 		num: -13,
 		gen: 9,
-		desc: "If held by a Cacturne, this item allows it to Mega Evolve in battle.",
 		isNonstandard: "Custom",
 	},
 	castformite: {
@@ -8404,7 +8394,6 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		},
 		num: -14,
 		gen: 9,
-		desc: "If held by a Castform forme, this item allows it to Mega Evolve in battle.",
 		isNonstandard: "Custom",
 	},
 	skuntankite: {
@@ -8417,7 +8406,6 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		},
 		num: -15,
 		gen: 9,
-		desc: "If held by a Skuntank, this item allows it to Mega Evolve in battle.",
 		isNonstandard: "Custom",
 	},
 	yanmeganite: {
@@ -8430,7 +8418,6 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		},
 		num: -16,
 		gen: 9,
-		desc: "If held by a Yanmega, this item allows it to Mega Evolve in battle.",
 		isNonstandard: "Custom",
 	},
 	gigalite: {
@@ -8443,7 +8430,6 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		},
 		num: -17,
 		gen: 9,
-		desc: "If held by a Gigalith, this item allows it to Mega Evolve in battle.",
 		isNonstandard: "Custom",
 	},
 	krookodite: {
@@ -8456,7 +8442,6 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		},
 		num: -18,
 		gen: 9,
-		desc: "If held by a Krookodile, this item allows it to Mega Evolve in battle.",
 		isNonstandard: "Custom",
 	},
 	crustlite: {
@@ -8469,7 +8454,6 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		},
 		num: -19,
 		gen: 9,
-		desc: "If held by a Crustle, this item allows it to Mega Evolve in battle.",
 		isNonstandard: "Custom",
 	},
 	zoroarkite: {
@@ -8485,7 +8469,6 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		},
 		num: -20,
 		gen: 9,
-		desc: "If held by a Zoroark or a Zoroark-Hisui, this item allows it to Mega Evolve in battle.",
 		isNonstandard: "Custom",
 	},
 	sawsbuckite: {
@@ -8503,7 +8486,6 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		},
 		num: -21,
 		gen: 9,
-		desc: "If held by a Sawsbuck, this item allows it to Mega Evolve in battle.",
 		isNonstandard: "Custom",
 	},
 	mienshanite: {
@@ -8516,7 +8498,6 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		},
 		num: -22,
 		gen: 9,
-		desc: "If held by a Mienshao, this item allows it to Mega Evolve in battle.",
 		isNonstandard: "Custom",
 	},
 	clawitzerite: {
@@ -8529,7 +8510,6 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		},
 		num: -23,
 		gen: 9,
-		desc: "If held by a Clawitzer, this item allows it to Mega Evolve in battle.",
 		isNonstandard: "Custom",
 	},
 	tyrantrumite: {
@@ -8542,7 +8522,6 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		},
 		num: -24,
 		gen: 9,
-		desc: "If held by a Tyrantrum, this item allows it to Mega Evolve in battle.",
 		isNonstandard: "Custom",
 	},
 	aurorusite: {
@@ -8555,7 +8534,6 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		},
 		num: -25,
 		gen: 9,
-		desc: "If held by a Aurorus, this item allows it to Mega Evolve in battle.",
 		isNonstandard: "Custom",
 	},
 	klefkite: {
@@ -8568,7 +8546,6 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		},
 		num: -26,
 		gen: 9,
-		desc: "If held by a Klefki, this item allows it to Mega Evolve in battle.",
 		isNonstandard: "Custom",
 	},
 	deciduitex: {
@@ -8581,7 +8558,6 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		},
 		num: -27,
 		gen: 9,
-		desc: "If held by a Decidueye, this item allows it to Mega Evolve in battle.",
 		isNonstandard: "Custom",
 	},
 	deciduitey: {
@@ -8594,7 +8570,18 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		},
 		num: -28,
 		gen: 9,
-		desc: "If held by a Decidueye, this item allows it to Mega Evolve in battle.",
+		isNonstandard: "Custom",
+	},
+	toucannonite: {
+		name: "Toucannonite",
+		spritenum: 578,
+		megaStone: { "Toucannon": "Toucannon-Mega" },
+		itemUser: ["Toucannon"],
+		onTakeItem(item, source) {
+			return !item.megaStone?.[source.baseSpecies.baseSpecies];
+		},
+		num: -29,
+		gen: 9,
 		isNonstandard: "Custom",
 	},
 	ribombinite: {
@@ -8605,7 +8592,7 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		onTakeItem(item, source) {
 			return !item.megaStone?.[source.baseSpecies.baseSpecies];
 		},
-		num: -29,
+		num: -30,
 		gen: 9,
 		desc: "If held by a Ribombee, this item allows it to Mega Evolve in battle.",
 		isNonstandard: "Custom",
@@ -8618,7 +8605,7 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		onTakeItem(item, source) {
 			return !item.megaStone?.[source.baseSpecies.baseSpecies];
 		},
-		num: -30,
+		num: -31,
 		gen: 9,
 		desc: "If held by a Salazzle, this item allows it to Mega Evolve in battle.",
 		isNonstandard: "Custom",
@@ -8634,24 +8621,11 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		onTakeItem(item, source) {
 			return !item.megaStone?.[source.baseSpecies.baseSpecies];
 		},
-		num: -31,
-		gen: 9,
-		desc: "If held by a Mimikyu, this item allows it to Mega Evolve in battle.",
-		isNonstandard: "Custom",
-	},
-	/*mimikyunitey: {
-		name: "Mimikyunite Y",
-		spritenum: 496,
-		megaStone: { "Mimikyu": "Mimikyu-Mega-Y" },
-		itemUser: ["Mimikyu"],
-		onTakeItem(item, source) {
-			return !item.megaStone?.[source.baseSpecies.baseSpecies];
-		},
 		num: -32,
 		gen: 9,
 		desc: "If held by a Mimikyu, this item allows it to Mega Evolve in battle.",
 		isNonstandard: "Custom",
-	},*/
+	},
 	dhelmite: {
 		name: "Dhelmite",
 		spritenum: 578,
@@ -9008,7 +8982,6 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		itemUser: ["Togedemaru"],
 		num: -56,
 		gen: 9,
-		shortDesc: "If held by a Togedemaru with Fickle Beam, it can use Volt Electro Slam.",
 		isNonstandard: "Custom",
 	},
 	jadeorb: {
@@ -9021,7 +8994,6 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		},
 		num: -57,
 		gen: 9,
-		desc: "If held by a Rayquaza, this item allows it to Mega Evolve in battle.",
 		isNonstandard: "Custom",
 	},
 	noblecrest: {

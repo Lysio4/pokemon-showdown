@@ -2758,7 +2758,79 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 		name: "Toucannonite",
 		shortDesc: "If held by a Toucannon, this item allows it to Mega Evolve in battle.",
 	},
-	// WIP
+	ribombinite: {
+		name: "Ribombinite",
+		shortDesc: "If held by a Ribombee, this item allows it to Mega Evolve in battle.",
+	},
+	salazzlite: {
+		name: "Salazzlite",
+		shortDesc: "If held by a Salazzle, this item allows it to Mega Evolve in battle.",
+	},
+	mimikyunite: {
+		name: "Mimikyunite",
+		shortDesc: "If held by a Mimikyu, this item allows it to Mega Evolve in battle.",
+	},
+	dhelmite: {
+		name: "Dhelmite",
+		shortDesc: "If held by a Dhelmise, this item allows it to Mega Evolve in battle.",
+	},
+	sandacondite: {
+		name: "Sandacondite",
+		shortDesc: "If held by a Sandaconda, this item allows it to Mega Evolve in battle.",
+	},
+	cramorantite: {
+		name: "Cramorantite",
+		shortDesc: "If held by a Cramorant, this item allows it to Mega Evolve in battle.",
+	},
+	toxtricitite: {
+		name: "Toxtricitite",
+		shortDesc: "If held by a Toxtricity, this item allows it to Mega Evolve in battle.",
+	},
+	centiskorchitex: {
+		name: "Centiskorchite X",
+		shortDesc: "If held by a Centiskorch, this item allows it to Mega Evolve in battle.",
+	},
+	centiskorchitey: {
+		name: "Centiskorchite Y",
+		shortDesc: "If held by a Centiskorch, this item allows it to Mega Evolve in battle.",
+	},
+	kleavorite: {
+		name: "Kleavorite",
+		shortDesc: "If held by a Kleavor, this item allows it to Mega Evolve in battle.",
+	},
+	rabscanite: {
+		name: "Rabscanite",
+		shortDesc: "If held by a Rabsca, this item allows it to Mega Evolve in battle.",
+	},
+	tinkatonite: {
+		name: "Tinkatonite",
+		shortDesc: "If held by a Tinkaton, this item allows it to Mega Evolve in battle.",
+	},
+	baskironite: {
+		name: "Baskironite",
+		shortDesc: "If held by a Baskiron, this item allows it to Mega Evolve in battle.",
+	},
+	terreptilite: {
+		name: "Terreptilite",
+		shortDesc: "If held by a Terreptile, this item allows it to Mega Evolve in battle.",
+	},
+	infarmatemite: {
+		name: "Infarmatemite",
+		shortDesc: "If held by a Infarmatem, this item allows it to Mega Evolve in battle.",
+	},
+	chakraseed: {
+		name: "Chakra Seed",
+		shortDesc: "If the terrain is Chakra Terrain, raises holder's Defense by 1 stage. Single use.",
+	},
+	honey: {
+		name: "Honey",
+		shortDesc: "Holder cures itself if it has a non-volatile status or is confused. Single use.",
+	},
+	indecisiveorb: {
+		name: "Indecisive Orb",
+		shortDesc: "Holder's attacks do 1.3× damage, and it can't use the same move twice in a row.",
+		desc: "Holder's move have 1.3x BP, but it can't use the same move twice in a row.",
+	},
 	identitycard: {
 		name: "Identity Card",
 		shortDesc: "Holder's typing cannot be changed by any move.",

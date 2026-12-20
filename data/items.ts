@@ -8594,7 +8594,6 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		},
 		num: -30,
 		gen: 9,
-		desc: "If held by a Ribombee, this item allows it to Mega Evolve in battle.",
 		isNonstandard: "Custom",
 	},
 	salazzlite: {
@@ -8607,7 +8606,6 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		},
 		num: -31,
 		gen: 9,
-		desc: "If held by a Salazzle, this item allows it to Mega Evolve in battle.",
 		isNonstandard: "Custom",
 	},
 	mimikyunite: {
@@ -8623,7 +8621,6 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		},
 		num: -32,
 		gen: 9,
-		desc: "If held by a Mimikyu, this item allows it to Mega Evolve in battle.",
 		isNonstandard: "Custom",
 	},
 	dhelmite: {
@@ -8636,7 +8633,6 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		},
 		num: -33,
 		gen: 9,
-		desc: "If held by a Dhelmise, this item allows it to Mega Evolve in battle.",
 		isNonstandard: "Custom",
 	},
 	sandacondite: {
@@ -8649,7 +8645,6 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		},
 		num: -34,
 		gen: 9,
-		desc: "If held by a Sandaconda, this item allows it to Mega Evolve in battle.",
 		isNonstandard: "Custom",
 	},
 	cramorantite: {
@@ -8665,7 +8660,6 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		},
 		num: -35,
 		gen: 9,
-		desc: "If held by a Cramorant, this item allows it to Mega Evolve in battle.",
 		isNonstandard: "Custom",
 	},
 	toxtricitite: {
@@ -8681,7 +8675,6 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		},
 		num: -36,
 		gen: 9,
-		desc: "If held by a Toxtricity, this item allows it to Mega Evolve in battle.",
 		isNonstandard: "Custom",
 	},
 	centiskorchitex: {
@@ -8694,7 +8687,6 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		},
 		num: -37,
 		gen: 9,
-		desc: "If held by a Centiskorch, this item allows it to Mega Evolve in battle.",
 		isNonstandard: "Custom",
 	},
 	centiskorchitey: {
@@ -8707,7 +8699,6 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		},
 		num: -38,
 		gen: 9,
-		desc: "If held by a Centiskorch, this item allows it to Mega Evolve in battle.",
 		isNonstandard: "Custom",
 	},
 	kleavorite: {
@@ -8720,7 +8711,6 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		},
 		num: -39,
 		gen: 9,
-		desc: "If held by a Kleavor, this item allows it to Mega Evolve in battle.",
 		isNonstandard: "Custom",
 	},
 	rabscanite: {
@@ -8733,7 +8723,6 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		},
 		num: -40,
 		gen: 9,
-		desc: "If held by a Rabsca, this item allows it to Mega Evolve in battle.",
 		isNonstandard: "Custom",
 	},
 	tinkatonite: {
@@ -8746,7 +8735,6 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		},
 		num: -41,
 		gen: 9,
-		desc: "If held by a Tinkaton, this item allows it to Mega Evolve in battle.",
 		isNonstandard: "Custom",
 	},
 	baskironite: {
@@ -8759,7 +8747,6 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		},
 		num: -42,
 		gen: 9,
-		desc: "If held by a Baskiron, this item allows it to Mega Evolve in battle.",
 		isNonstandard: "Custom",
 	},
 	terreptilite: {
@@ -8772,7 +8759,6 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		},
 		num: -43,
 		gen: 9,
-		desc: "If held by a Terreptile, this item allows it to Mega Evolve in battle.",
 		isNonstandard: "Custom",
 	},
 	infarmatemite: {
@@ -8785,13 +8771,11 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		},
 		num: -44,
 		gen: 9,
-		desc: "If held by a Infarmatem, this item allows it to Mega Evolve in battle.",
 		isNonstandard: "Custom",
 	},
 
 	chakraseed: {
 		name: "Chakra Seed",
-		shortDesc: "If the terrain is Chakra Terrain, raises holder's Defense by 1 stage. Single use.",
 		spritenum: 664,
 		fling: {
 			basePower: 10,
@@ -8820,7 +8804,6 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		},
 		num: -46,
 		gen: 9,
-		shortDesc: "Holder cures itself if it has a non-volatile status or is confused. Single use.",
 		onAfterSetStatus(status, pokemon) {
 			pokemon.eatItem();
 		},
@@ -8846,7 +8829,6 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		onModifyDamage(damage, source, target, move) {
 			return this.chainModify(1.3);
 		},
-		desc: "Holder's move have 1.3x BP, but it can't use the same move twice in a row.",
 		num: -47,
 		gen: 9,
 		isNonstandard: "Custom",

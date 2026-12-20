@@ -206,7 +206,7 @@ export const Pokedex: {[k: string]: ModdedSpeciesData;} = {
 	},
 	tauros: {
 		inherit: true,
-		baseStats: { hp: 75, atk: 120, def: 95, spa: 30, spd: 70, spe: 120 },
+		baseStats: { hp: 75, atk: 110, def: 95, spa: 40, spd: 70, spe: 120 },
 	},
 	taurospaldeacombat: {
 		inherit: true,
@@ -320,17 +320,17 @@ export const Pokedex: {[k: string]: ModdedSpeciesData;} = {
 	},
 	chinchou: {
 		inherit: true,
-		abilities: {0: "Volt Absorb", 1: "Illuminate", H: "Night Light"},
+		abilities: { 0: "Volt Absorb", 1: "Illuminate", H: "Night Light" },
 	},
 	lanturn: {
 		inherit : true,
-		baseStats: {hp: 125, atk: 48, def: 68, spa: 76, spd: 86, spe: 67},
-		abilities: {0: "Volt Absorb", 1: "Illuminate", H: "Night Light"},
+		baseStats: { hp: 125, atk: 48, def: 68, spa: 76, spd: 86, spe: 67 },
+		abilities: { 0: "Volt Absorb", 1: "Illuminate", H: "Night Light" },
 	},
 	igglybuff: {
 		inherit: true,
-		baseStats: {hp: 90, atk: 30, def: 15, spa: 48, spd: 20, spe: 15},
-		abilities: {0: "Sheer Force", 1: "Competitive", H: "Friend Guard"},
+		baseStats: { hp: 90, atk: 30, def: 15, spa: 48, spd: 20, spe: 15 },
+		abilities: { 0: "Sheer Force", 1: "Competitive", H: "Friend Guard" },
 	},
 	togepi: {
 		inherit: true,
@@ -342,34 +342,34 @@ export const Pokedex: {[k: string]: ModdedSpeciesData;} = {
 	},
 	mareep: {
 		inherit: true,
-		abilities: {0: "Static", 1: "Night Light", H: "Plus"},
+		abilities: { 0: "Static", 1: "Night Light", H: "Plus" },
 	},
 	flaaffy: {
 		inherit: true,
-		abilities: {0: "Static", 1: "Night Light", H: "Plus"},
+		abilities: { 0: "Static", 1: "Night Light", H: "Plus" },
 	},
 	ampharos: {
 		inherit: true,
-		abilities: {0: "Static", 1: "Night Light", H: "Mold Breaker"},
+		abilities: { 0: "Static", 1: "Night Light", H: "Mold Breaker" },
 	},
 	ampharosmega: {
 		inherit: true,
-		baseStats: {hp: 90, atk: 75, def: 115, spa: 165, spd: 120, spe: 45},
-		abilities: {0: "Fluffy"},
+		baseStats: { hp: 90, atk: 75, def: 115, spa: 165, spd: 120, spe: 45 },
+		abilities: { 0: "Fluffy"},
 	},
 	bellossom: {
 		inherit: true,
 		types: ["Grass", "Fairy"],
-		baseStats: {hp: 75, atk: 80, def: 95, spa: 95, spd: 100, spe: 60},
-		abilities: {0: "Chlorophyll", 1: "Flower Veil", H: "Healer"},
+		baseStats: { hp: 75, atk: 80, def: 95, spa: 95, spd: 100, spe: 60 },
+		abilities: { 0: "Chlorophyll", 1: "Flower Veil", H: "Healer"},
 	},
 	azumarill: {
 		inherit: true,
-		baseStats: {hp: 100, atk: 60, def: 80, spa: 60, spd: 80, spe: 50},
+		baseStats: { hp: 100, atk: 60, def: 80, spa: 60, spd: 80, spe: 50 },
 	},
 	politoed: {
 		inherit: true,
-		baseStats: {hp: 90, atk: 75, def: 90, spa: 90, spd: 100, spe: 70},
+		baseStats: { hp: 90, atk: 75, def: 90, spa: 90, spd: 100, spe: 70 },
 	},
 	hoppip: {
 		inherit: true,
@@ -381,12 +381,12 @@ export const Pokedex: {[k: string]: ModdedSpeciesData;} = {
 	},
 	jumpluff: {
 		inherit: true,
-		baseStats: {hp: 75, atk: 55, def: 70, spa: 55, spd: 95, spe: 130},
+		baseStats: { hp: 75, atk: 55, def: 70, spa: 55, spd: 95, spe: 130 },
 		abilities: { 0: "Chlorophyll", 1: "Wimp Out", H: "Wind Rider" },
 	},
 	sunflora: {
 		inherit: true,
-		baseStats: {hp: 85, atk: 50, def: 75, spa: 125, spd: 95, spe: 30},
+		baseStats: { hp: 85, atk: 50, def: 75, spa: 125, spd: 95, spe: 30 },
 		abilities: { 0: "Chlorophyll", 1: "Solar Power", H: "Drought" },
 	},
 	wooper: {
@@ -1065,7 +1065,7 @@ export const Pokedex: {[k: string]: ModdedSpeciesData;} = {
 	},
 	rotomfan: {
 		inherit: true,
-		abilities: {0: "Levitate", H: "Wind Power" },
+		abilities: { 0: "Levitate", H: "Wind Power" },
 	},
 	rotommow: {
 		inherit: true,
@@ -1090,9 +1090,6 @@ export const Pokedex: {[k: string]: ModdedSpeciesData;} = {
 	palkiaorigin: {
 		inherit: true,
 		abilities: { 0: "Graviton" },
-	},
-	regigigas: {
-		inherit: true,
 	},
 	darkraimega: {
 		inherit: true,
@@ -1319,11 +1316,11 @@ export const Pokedex: {[k: string]: ModdedSpeciesData;} = {
    },
 	cinccino: {
 		inherit: true,
-		baseStats: {hp: 75, atk: 110, def: 60, spa: 65, spd: 60, spe: 115},
+		baseStats: { hp: 75, atk: 110, def: 60, spa: 65, spd: 60, spe: 115 },
 	},
 	gothitelle: {
 		inherit: true,
-		baseStats: {hp: 80, atk: 55, def: 95, spa: 95, spd: 110, spe: 65},
+		baseStats: { hp: 80, atk: 55, def: 95, spa: 95, spd: 110, spe: 65 },
 	},
 	swanna: {
 		inherit: true,
@@ -1331,7 +1328,7 @@ export const Pokedex: {[k: string]: ModdedSpeciesData;} = {
 	},
 	vanilluxe: {
 		inherit: true,
-		baseStats: {hp: 81, atk: 60, def: 90, spa: 125, spd: 100, spe: 79},
+		baseStats: { hp: 81, atk: 60, def: 90, spa: 125, spd: 100, spe: 79 },
 	},
 	sawsbuck: {
 		inherit: true,
@@ -1510,7 +1507,7 @@ export const Pokedex: {[k: string]: ModdedSpeciesData;} = {
 	},
 	pangoro: {
 		inherit: true,
-		baseStats: {hp: 95, atk: 124, def: 78, spa: 69, spd: 71, spe: 78},
+		baseStats: { hp: 95, atk: 124, def: 78, spa: 69, spd: 71, spe: 78 },
 		abilities: { 0: "Iron Fist", 1: "Blind Rage", H: "Scrappy" },
 	},
 	spritzee: {
@@ -1519,12 +1516,12 @@ export const Pokedex: {[k: string]: ModdedSpeciesData;} = {
 	},
 	aromatisse: {
 		inherit: true,
-		baseStats: {hp: 101, atk: 72, def: 77, spa: 109, spd: 89, spe: 29},
-		abilities: {0: "Healer", 1: "Poison Heal", H: "Aroma Veil"},
+		baseStats: { hp: 101, atk: 72, def: 77, spa: 109, spd: 89, spe: 29 },
+		abilities: { 0: "Healer", 1: "Poison Heal", H: "Aroma Veil" },
 	},
 	slurpuff: {
 		inherit: true,
-		baseStats: {hp: 82, atk: 90, def: 86, spa: 75, spd: 75, spe: 72},
+		baseStats: { hp: 82, atk: 90, def: 86, spa: 75, spd: 75, spe: 72 },
 	},
 	malamarmega: {
 		inherit: true,
@@ -1585,35 +1582,35 @@ export const Pokedex: {[k: string]: ModdedSpeciesData;} = {
 	},
 	pumpkaboo: {
 		inherit: true,
-		abilities: {0: "Night Light", 1: "Light Power", H: "Flash Fire"},
+		abilities: { 0: "Night Light", 1: "Light Power", H: "Flash Fire" },
 	},
 	pumpkaboosmall: {
 		inherit: true,
-		abilities: {0: "Night Light", 1: "Light Power", H: "Flash Fire"},
+		abilities: { 0: "Night Light", 1: "Light Power", H: "Flash Fire" },
 	},
 	pumpkaboolarge: {
 		inherit: true,
-		abilities: {0: "Night Light", 1: "Light Power", H: "Flash Fire"},
+		abilities: { 0: "Night Light", 1: "Light Power", H: "Flash Fire" },
 	},
 	pumpkaboosuper: {
 		inherit: true,
-		abilities: {0: "Night Light", 1: "Light Power", H: "Flash Fire"},
+		abilities: { 0: "Night Light", 1: "Light Power", H: "Flash Fire" },
 	},
 	gourgeist: {
 		inherit: true,
-		abilities: {0: "Night Light", 1: "Light Power", H: "Flash Fire"},
+		abilities: { 0: "Night Light", 1: "Light Power", H: "Flash Fire" },
 	},
 	gourgeistsmall: {
 		inherit: true,
-		abilities: {0: "Night Light", 1: "Light Power", H: "Flash Fire"},
+		abilities: { 0: "Night Light", 1: "Light Power", H: "Flash Fire" },
 	},
 	gourgeistlarge: {
 		inherit: true,
-		abilities: {0: "Night Light", 1: "Light Power", H: "Flash Fire"},
+		abilities: { 0: "Night Light", 1: "Light Power", H: "Flash Fire" },
 	},
 	gourgeistsuper: {
 		inherit: true,
-		abilities: {0: "Night Light", 1: "Light Power", H: "Flash Fire"},
+		abilities: { 0: "Night Light", 1: "Light Power", H: "Flash Fire" },
 	},
 	avalugg: {
 		inherit: true,
@@ -1665,7 +1662,7 @@ export const Pokedex: {[k: string]: ModdedSpeciesData;} = {
 	},
 	grubbin: {
 		inherit: true,
-		abilities: {0: "Swarm", H: "Volt Absorb"},
+		abilities: { 0: "Swarm", H: "Volt Absorb" },
 	},
 	charjabug: {
 		inherit: true,
@@ -1704,20 +1701,20 @@ export const Pokedex: {[k: string]: ModdedSpeciesData;} = {
 	},
 	araquanid: {
 		inherit: true,
-		baseStats: {hp: 76, atk: 80, def: 92, spa: 60, spd: 132, spe: 42},
+		baseStats: { hp: 76, atk: 80, def: 92, spa: 60, spd: 132, spe: 42 },
 	},
 	lurantis: {
 		inherit: true,
-		baseStats: {hp: 70, atk: 105, def: 90, spa: 80, spd: 90, spe: 70},
+		baseStats: { hp: 70, atk: 105, def: 90, spa: 80, spd: 90, spe: 70 },
 	},
 	morelull: {
 		inherit: true,
-		abilities: {0: "Illuminate", 1: "Night Light", H: "Rain Dish"},
+		abilities: { 0: "Illuminate", 1: "Night Light", H: "Rain Dish" },
 	},
 	shiinotic: {
 		inherit: true,
-		baseStats: {hp: 80, atk: 45, def: 100, spa: 110, spd: 120, spe: 30},
-		abilities: {0: "Illuminate", 1: "Night Light", H: "Rain Dish"},
+		baseStats: { hp: 80, atk: 45, def: 100, spa: 110, spd: 120, spe: 30 },
+		abilities: { 0: "Illuminate", 1: "Night Light", H: "Rain Dish" },
 	},
 	salazzle: {
 		inherit: true,
@@ -1907,29 +1904,29 @@ export const Pokedex: {[k: string]: ModdedSpeciesData;} = {
 	},
 	eldegoss: {
 		inherit: true,
-		baseStats: {hp: 80, atk: 50, def: 100, spa: 80, spd: 120, spe: 60},
+		baseStats: { hp: 80, atk: 50, def: 100, spa: 80, spd: 120, spe: 60 },
 	},
 	dubwool: {
 		inherit: true,
-		baseStats: {hp: 82, atk: 80, def: 100, spa: 50, spd: 90, spe: 88},
+		baseStats: { hp: 82, atk: 80, def: 100, spa: 50, spd: 90, spe: 88 },
 	},
 	drednaw: {
 		inherit: true,
-		baseStats: {hp: 90, atk: 115, def: 90, spa: 38, spd: 68, spe: 84},
+		baseStats: { hp: 90, atk: 115, def: 90, spa: 38, spd: 68, spe: 84 },
 	},
 	yamper: {
 		inherit: true,
-		abilities: {0: "Ball Fetch", 1: "Galvanize", H: "Rattled"},
+		abilities: { 0: "Ball Fetch", 1: "Galvanize", H: "Rattled"},
 	},
 	boltund: {
 		inherit: true,
-		baseStats: {hp: 69, atk: 110, def: 60, spa: 90, spd: 60, spe: 121},
-		abilities: {0: "Strong Jaw", 1: "Galvanize", H: "Competitive"},
+		baseStats: { hp: 69, atk: 110, def: 60, spa: 90, spd: 60, spe: 121 },
+		abilities: { 0: "Strong Jaw", 1: "Galvanize", H: "Competitive" },
 	},
 	coalossal: {
 		inherit: true,
-		baseStats: {hp: 110, atk: 60, def: 130, spa: 90, spd: 90, spe: 30},
-		abilities: {0: "Steam Engine", 1: "Flame Body", H: "Evaporate"},
+		baseStats: { hp: 110, atk: 60, def: 130, spa: 90, spd: 90, spe: 30 },
+		abilities: { 0: "Steam Engine", 1: "Flame Body", H: "Evaporate" },
 	},
 	flapple: {
 		inherit: true,
@@ -1946,17 +1943,17 @@ export const Pokedex: {[k: string]: ModdedSpeciesData;} = {
 	},
 	cramorant: {
 		inherit: true,
-		baseStats: {hp: 90, atk: 85, def: 55, spa: 85, spd: 95, spe: 85},
+		baseStats: { hp: 90, atk: 85, def: 55, spa: 85, spd: 95, spe: 85 },
 		otherFormes: ["Cramorant-Gulping", "Cramorant-Gorging", "Cramorant-Mega", "Cramorant-Gulping-Mega", "Cramorant-Gorging-Mega"],
 		formeOrder: ["Cramorant", "Cramorant-Gulping", "Cramorant-Gorging", "Cramorant-Mega", "Cramorant-Gulping-Mega", "Cramorant-Gorging-Mega"],
 	},
 	cramorantgulping: {
 		inherit: true,
-		baseStats: {hp: 90, atk: 85, def: 55, spa: 85, spd: 95, spe: 85},
+		baseStats: { hp: 90, atk: 85, def: 55, spa: 85, spd: 95, spe: 85 },
 	},
 	cramorantgorging: {
 		inherit: true,
-		baseStats: {hp: 90, atk: 85, def: 55, spa: 85, spd: 95, spe: 85},
+		baseStats: { hp: 90, atk: 85, def: 55, spa: 85, spd: 95, spe: 85 },
 	},
 	toxtricity: {
 		inherit: true,
@@ -1975,11 +1972,11 @@ export const Pokedex: {[k: string]: ModdedSpeciesData;} = {
 	},
 	grimmsnarl: {
 		inherit: true,
-		baseStats: {hp: 95, atk: 120, def: 75, spa: 75, spd: 85, spe: 60},
+		baseStats: { hp: 95, atk: 120, def: 75, spa: 75, spd: 85, spe: 60 },
 	},
 	obstagoon: {
 		inherit: true,
-		baseStats: {hp: 93, atk: 90, def: 101, spa: 60, spd: 81, spe: 105},
+		baseStats: { hp: 93, atk: 90, def: 101, spa: 60, spd: 81, spe: 105 },
 	},
 	corsolagalar: {
 		inherit: true,
@@ -1995,11 +1992,11 @@ export const Pokedex: {[k: string]: ModdedSpeciesData;} = {
 	},
 	milcery: {
 		inherit: true,
-		abilities: {0: "Sweet Veil", 1: "Hyperglycemia", H: "Aroma Veil"},
+		abilities: { 0: "Sweet Veil", 1: "Hyperglycemia", H: "Aroma Veil" },
 	},
 	alcremie: {
 		inherit: true,
-		abilities: {0: "Sweet Veil", 1: "Hyperglycemia", H: "Aroma Veil"},
+		abilities: { 0: "Sweet Veil", 1: "Hyperglycemia", H: "Aroma Veil" },
 	},
 	mrrime: {
 		inherit: true,
@@ -2274,10 +2271,6 @@ export const Pokedex: {[k: string]: ModdedSpeciesData;} = {
 	ironcrown: {
 		inherit: true,
 		abilities: { 0: "Quark Drive", H: "Justified" },
-	},
-	terapagosstellar: {
-		inherit: true,
-		requiredItem: "Tera Orb",
 	},
 	pecharunt: {
 		inherit: true,

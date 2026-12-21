@@ -1037,7 +1037,7 @@ export const Pokedex: {[k: string]: ModdedSpeciesData;} = {
 	},
 	mamoswine: {
 		inherit: true,
-		baseStats: { hp: 110, atk: 130, def: 80, spa: 70, spd: 60, spe: 90 },
+		abilities: { 0: "Oblivious", 1: "Slush Rush", H: "Thick Fat" },
 	},
 	probopass: {
 		inherit: true,

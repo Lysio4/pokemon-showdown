@@ -3635,7 +3635,7 @@ export const FormatsData: { [k: string]: SpeciesFormatsData; } = {
 		doublesTier: "DUber",
 	},
 	zygarde: {
-		tier: "Uber",
+		tier: "OU",
 		doublesTier: "DUber",
 	},
 	zygarde10: {

@@ -1814,6 +1814,10 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 			desc: "This Pokemon's moves ignore substitutes and cannot be redirected to a different target by any effect.",
 			shortDesc: "This Pokemon's moves ignore substitutes and cannot be redirected by any effect.",
 		},
+		championsregmb: {
+			desc: "This Pokemon's moves cannot be redirected to a different target by any effect.",
+			shortDesc: "This Pokemon's moves cannot be redirected to a different target by any effect.",
+		},
 	},
 	stamina: {
 		name: "Stamina",

@@ -497,7 +497,9 @@ export const Scripts: ModdedBattleScriptsData = {
     this.modData('Learnsets', 'chesnaught').learnset.golemstrike = ['9M'];
     this.modData('Learnsets', 'diggersby').learnset.golemstrike = ['9M'];
     this.modData('Learnsets', 'binacle').learnset.golemstrike = ['9M'];
-    this.modData('Learnsets', 'barbaracle').learnset.golemstrike = ['9M'];
+	 this.modData('Learnsets', 'barbaracle').learnset.golemstrike = ['9M'];
+	 this.modData('Learnsets', 'tyrunt').learnset.golemstrike = ['9M'];
+	 this.modData('Learnsets', 'tyrantrum').learnset.golemstrike = ['9M'];
     this.modData('Learnsets', 'avalugghisui').learnset.golemstrike = ['9M'];
     this.modData('Learnsets', 'crabrawler').learnset.golemstrike = ['9M'];
     this.modData('Learnsets', 'crabominable').learnset.golemstrike = ['9M'];
@@ -1445,7 +1447,8 @@ export const Scripts: ModdedBattleScriptsData = {
     this.modData('Learnsets', 'magearnaoriginal').learnset.powergem = ['9L1']; // ZA addition
     this.modData('Learnsets', 'stakataka').learnset.zawalludo = ['9L1'];
     this.modData('Learnsets', 'blacephalon').learnset.poltergeist = ['9L1'];
-    this.modData('Learnsets', 'blacephalon').learnset.shadowsneak = ['9L1'];
+	 this.modData('Learnsets', 'blacephalon').learnset.shadowsneak = ['9L1'];
+	 this.modData('Learnsets', 'marshadow').learnset.icywind = ['9L1'];
     this.modData('Learnsets', 'zeraora').learnset.skyuppercut = ['9L1'];
 
     // Gen 8:

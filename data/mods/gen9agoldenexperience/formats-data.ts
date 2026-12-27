@@ -272,7 +272,7 @@ export const FormatsData: { [k: string]: SpeciesFormatsData; } = {
 		doublesTier: "DOU",
 	},
 	clefable: {
-		tier: "OU",
+		tier: "UU",
 		doublesTier: "DUU",
 	},
 	clefablemega: {
@@ -412,7 +412,7 @@ export const FormatsData: { [k: string]: SpeciesFormatsData; } = {
 		doublesTier: "DUU",
 	},
 	arcaninehisui: {
-		tier: "RU",
+		tier: "OU",
 		doublesTier: "DOU",
 	},
 	poliwag: {
@@ -809,7 +809,7 @@ export const FormatsData: { [k: string]: SpeciesFormatsData; } = {
 		doublesTier: "DUU",
 	},
 	scizormega: {
-		tier: "OU",
+		tier: "UU",
 		doublesTier: "DUU",
 	},
 	scizorgalar: {
@@ -1600,7 +1600,7 @@ export const FormatsData: { [k: string]: SpeciesFormatsData; } = {
 		tier: "LC",
 	},
 	ninjask: {
-		tier: "NU",
+		tier: "OU",
 		doublesTier: "DUU",
 	},
 	shedinja: {
@@ -2053,7 +2053,7 @@ export const FormatsData: { [k: string]: SpeciesFormatsData; } = {
 		doublesTier: "DOU",
 	},
 	latiosmega: {
-		tier: "OU",
+		tier: "UU",
 		doublesTier: "DOU",
 	},
 	kyogre: {
@@ -2399,7 +2399,7 @@ export const FormatsData: { [k: string]: SpeciesFormatsData; } = {
 		doublesTier: "DUU",
 	},
 	azelf: {
-		tier: "OU",
+		tier: "UU",
 		doublesTier: "DUU",
 	},
 	dialga: {
@@ -2772,7 +2772,7 @@ export const FormatsData: { [k: string]: SpeciesFormatsData; } = {
 		doublesTier: "DUU",
 	},
 	lilliganthisui: {
-		tier: "RUBL",
+		tier: "OU",
 		doublesTier: "DUU",
 	},
 	basculin: {
@@ -3434,7 +3434,7 @@ export const FormatsData: { [k: string]: SpeciesFormatsData; } = {
 		natDexDoublesOverride: "NFE",
 	},
 	aegislash: {
-		tier: "UU",
+		tier: "OU",
 		doublesTier: "DUU",
 	},
 	aegislashblade: {
@@ -4099,7 +4099,7 @@ export const FormatsData: { [k: string]: SpeciesFormatsData; } = {
 		doublesTier: "DOU",
 	},
 	tapufini: {
-		tier: "UU",
+		tier: "OU",
 		doublesTier: "DOU",
 	},
 	cosmog: {

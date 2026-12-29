@@ -1156,6 +1156,22 @@ export const Moves: { [k: string]: ModdedMoveData; } = {
 		accuracy: 100,
 		basePower: 90,
 	},
+	xscissor: {
+		inherit: true,
+		modded: true, // this makes its description display in Data Mod
+		onAfterHit(target, source) {
+			this.field.removePseudoWeather('magicroom');
+			this.field.removePseudoWeather('trickroom');
+			this.field.removePseudoWeather('wonderroom');
+		},
+		onAfterSubDamage(damage, target, source) {
+			if (source.hp) {
+				this.field.clearTerrain();
+			}
+		},
+		desc: "Ends the effects of Magic Room, Trick Room and Wonder Room.",
+		shortDesc: "Ends the effects of rooms.",
+	},
 
 
 

@@ -394,7 +394,8 @@ export const Scripts: ModdedBattleScriptsData = {
     this.modData('Learnsets', 'copperajah').learnset.landslide = ['9M'];
     this.modData('Learnsets', 'ironthorns').learnset.landslide = ['9M'];
 
-    // downdraft
+	 // downdraft
+	 this.modData('Learnsets', 'clefable').learnset.downdraft = ['9M'];
     this.modData('Learnsets', 'articuno').learnset.downdraft = ['9M'];
     this.modData('Learnsets', 'articunogalar').learnset.downdraft = ['9M'];
     this.modData('Learnsets', 'zapdos').learnset.downdraft = ['9M'];
@@ -903,7 +904,8 @@ export const Scripts: ModdedBattleScriptsData = {
     this.modData('Learnsets', 'taurospaldeaaqua').learnset.crunch = ['9L1'];
     this.modData('Learnsets', 'taurospaldeaaqua').learnset.slackoff = ['9L1'];
     this.modData('Learnsets', 'taurospaldeablaze').learnset.crunch = ['9L1'];
-    this.modData('Learnsets', 'taurospaldeablaze').learnset.slackoff = ['9L1'];
+	 this.modData('Learnsets', 'taurospaldeablaze').learnset.slackoff = ['9L1'];
+	 this.modData('Learnsets', 'gyarados').learnset.liquidation = ['9L1'];
     this.modData('Learnsets', 'eevee').learnset.slackoff = ['9L1'];
     this.modData('Learnsets', 'eevee').learnset.uturn = ['9L1'];
     this.modData('Learnsets', 'vaporeon').learnset.bouncybubble = ['9L1'];

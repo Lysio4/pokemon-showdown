@@ -2900,6 +2900,6 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 	},
 	noblecrest: {
 		name: "Noble Crest",
-		shortDesc: "If held by a Noble Pokemon, the holder is immune to recoil damages, can't miss its moves, and has x1.2 base power on all its moves.",
+		shortDesc: "If held by a Noble Pokemon, the holder is immune to indirect damage and has x1.1 accuracy on all its moves.",
 	},
 };

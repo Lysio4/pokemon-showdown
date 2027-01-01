@@ -9145,24 +9145,17 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		fling: {
 			basePower: 100,
 		},
-		onBasePowerPriority: 15,
-		onBasePower(basePower, user, target, move) {
-			if (user.baseSpecies.name.startsWith('Arcanine-Hisui') || user.baseSpecies.name.startsWith('Electrode-Hisui') || user.baseSpecies.name.startsWith('Lilligant-Hisui') || user.baseSpecies.name.startsWith('Avalugg-Hisui') || user.baseSpecies.name.startsWith('Kleavor')) {
-				return this.chainModify([4915, 4096]);
-			}
-		},
 		onDamage(damage, target, source, effect) {
-			if (effect.id === 'recoil' && (target?.baseSpecies.name.startsWith('Arcanine-Hisui') || target?.baseSpecies.name.startsWith('Electrode-Hisui') || target?.baseSpecies.name.startsWith('Lilligant-Hisui') || target?.baseSpecies.name.startsWith('Avalugg-Hisui') || target?.baseSpecies.name.startsWith('Kleavor'))) {
-				if (!this.activeMove) throw new Error("Battle.activeMove is null");
-				if (this.activeMove.id !== 'struggle') return null;
+			if (effect.effectType !== 'Move' && (target?.baseSpecies.name.startsWith('Arcanine-Hisui') || target?.baseSpecies.name.startsWith('Electrode-Hisui') || target?.baseSpecies.name.startsWith('Lilligant-Hisui') || target?.baseSpecies.name.startsWith('Avalugg-Hisui') || target?.baseSpecies.name.startsWith('Kleavor'))) {
+				if (effect.effectType === 'Ability') this.add('-activate', source, 'ability: ' + effect.name);
+				return false;
 			}
 		},
-		onSourceAccuracy(accuracy, target, source, move) {
-			if (typeof accuracy !== 'number') return;
-			if (source.baseSpecies.name.startsWith('Arcanine-Hisui') || source.baseSpecies.name.startsWith('Electrode-Hisui') || source.baseSpecies.name.startsWith('Lilligant-Hisui') || source.baseSpecies.name.startsWith('Avalugg-Hisui') || source.baseSpecies.name.startsWith('Kleavor')) {
-				return true;
+		onSourceModifyAccuracyPriority: -2,
+		onSourceModifyAccuracy(accuracy, target, source, move) {
+			if (typeof accuracy === 'number' && (source.baseSpecies.name.startsWith('Arcanine-Hisui') || source.baseSpecies.name.startsWith('Electrode-Hisui') || source.baseSpecies.name.startsWith('Lilligant-Hisui') || source.baseSpecies.name.startsWith('Avalugg-Hisui') || source.baseSpecies.name.startsWith('Kleavor'))) {
+				return this.chainModify([4505, 4096]);
 			}
-			return accuracy;
 		},
 		itemUser: ["Arcanine-Hisui", "Electrode-Hisui", "Lilligant-Hisui", "Avalugg-Hisui", "Kleavor"],
 		num: -58,

@@ -354,7 +354,6 @@ export const Pokedex: {[k: string]: ModdedSpeciesData;} = {
 	},
 	ampharosmega: {
 		inherit: true,
-		baseStats: { hp: 90, atk: 75, def: 115, spa: 165, spd: 120, spe: 45 },
 		abilities: { 0: "Fluffy"},
 	},
 	bellossom: {
@@ -964,7 +963,6 @@ export const Pokedex: {[k: string]: ModdedSpeciesData;} = {
 	},
 	garchompmega: {
 		inherit: true,
-		baseStats: { hp: 108, atk: 170, def: 105, spa: 120, spd: 95, spe: 102 },
 		abilities: { 0: "Sharpness" },
 	},
 	hippopotas: {

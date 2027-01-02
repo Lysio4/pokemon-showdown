@@ -12,12 +12,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	venusaur: {
 		tier: "UU",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	venusaurmega: {
 		tier: "UU",
 		doublesTier: "(DOU)",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	venusaurgmax: {
 		isNonstandard: "Past",
@@ -36,17 +36,17 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	charizard: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	charizardmegax: {
 		tier: "UUBL",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	charizardmegay: {
 		tier: "UUBL",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	charizardgmax: {
 		isNonstandard: "Past",
@@ -65,7 +65,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	blastoise: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	blastoisemega: {
 		tier: "Uber",
@@ -89,7 +89,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	butterfree: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	butterfreegmax: {
 		isNonstandard: "Past",
@@ -108,12 +108,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	beedrill: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	beedrillmega: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	pidgey: {
 		isNonstandard: "Past",
@@ -128,12 +128,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	pidgeot: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	pidgeotmega: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	rattata: {
 		isNonstandard: "Past",
@@ -148,12 +148,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	raticate: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	raticatealola: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	raticatealolatotem: {
 		isNonstandard: "Past",
@@ -167,7 +167,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	fearow: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	ekans: {
 		isNonstandard: "Past",
@@ -177,7 +177,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	arbok: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	pichu: {
 		isNonstandard: "Past",
@@ -219,37 +219,37 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	pikachuoriginal: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	pikachuhoenn: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	pikachusinnoh: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	pikachuunova: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	pikachukalos: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	pikachualola: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	pikachupartner: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	pikachustarter: {
 		isNonstandard: "LGPE",
@@ -262,22 +262,22 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	pikachuworld: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	raichu: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	raichualola: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	raichumegax: {
 		tier: "UU",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	raichumegay: {
 		tier: "Uber",
@@ -297,12 +297,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	sandslash: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	sandslashalola: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	nidoranf: {
 		isNonstandard: "Past",
@@ -317,7 +317,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	nidoqueen: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	nidoranm: {
 		isNonstandard: "Past",
@@ -332,7 +332,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	nidoking: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	cleffa: {
 		isNonstandard: "Past",
@@ -347,7 +347,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	clefable: {
 		tier: "OU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	clefablemega: {
 		tier: "OU",
@@ -367,12 +367,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	ninetales: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	ninetalesalola: {
 		tier: "UU",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	igglybuff: {
 		isNonstandard: "Past",
@@ -387,7 +387,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	wigglytuff: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	zubat: {
 		isNonstandard: "Past",
@@ -402,7 +402,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	crobat: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	oddish: {
 		isNonstandard: "Past",
@@ -417,12 +417,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	vileplume: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	bellossom: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	paras: {
 		isNonstandard: "Past",
@@ -432,7 +432,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	parasect: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	venonat: {
 		isNonstandard: "Past",
@@ -442,7 +442,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	venomoth: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	diglett: {
 		isNonstandard: "Past",
@@ -457,12 +457,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	dugtrio: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	dugtrioalola: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	meowth: {
 		isNonstandard: "Past",
@@ -486,17 +486,17 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	persian: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	persianalola: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	perrserker: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	psyduck: {
 		isNonstandard: "Past",
@@ -506,7 +506,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	golduck: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	mankey: {
 		isNonstandard: "Past",
@@ -531,12 +531,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	arcanine: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	arcaninehisui: {
 		tier: "UU",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	poliwag: {
 		isNonstandard: "Past",
@@ -551,12 +551,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	poliwrath: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	politoed: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	abra: {
 		isNonstandard: "Past",
@@ -571,12 +571,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	alakazam: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	alakazammega: {
 		tier: "Uber",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	machop: {
 		isNonstandard: "Past",
@@ -591,7 +591,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	machamp: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	machampgmax: {
 		isNonstandard: "Past",
@@ -610,12 +610,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	victreebel: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	victreebelmega: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	tentacool: {
 		isNonstandard: "Past",
@@ -625,7 +625,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	tentacruel: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	geodude: {
 		isNonstandard: "Past",
@@ -650,12 +650,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	golem: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	golemalola: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	ponyta: {
 		isNonstandard: "Past",
@@ -670,12 +670,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	rapidash: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	rapidashgalar: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	slowpoke: {
 		isNonstandard: "Past",
@@ -690,22 +690,22 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	slowbro: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	slowbromega: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	slowbrogalar: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	slowking: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	slowkinggalar: {
 		tier: "OU",
@@ -725,12 +725,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	magnezone: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	farfetchd: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	farfetchdgalar: {
 		isNonstandard: "Past",
@@ -740,7 +740,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	sirfetchd: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	doduo: {
 		isNonstandard: "Past",
@@ -750,7 +750,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	dodrio: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	seel: {
 		isNonstandard: "Past",
@@ -760,7 +760,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	dewgong: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	grimer: {
 		isNonstandard: "Past",
@@ -775,12 +775,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	muk: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	mukalola: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	shellder: {
 		isNonstandard: "Past",
@@ -790,7 +790,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	cloyster: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	gastly: {
 		isNonstandard: "Past",
@@ -805,7 +805,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	gengar: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	gengarmega: {
 		tier: "Uber",
@@ -824,12 +824,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	steelix: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	steelixmega: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	drowzee: {
 		isNonstandard: "Past",
@@ -839,7 +839,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	hypno: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	krabby: {
 		isNonstandard: "Past",
@@ -849,7 +849,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	kingler: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	kinglergmax: {
 		isNonstandard: "Past",
@@ -868,12 +868,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	electrode: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	electrodehisui: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	exeggcute: {
 		isNonstandard: "Past",
@@ -883,12 +883,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	exeggutor: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	exeggutoralola: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	cubone: {
 		isNonstandard: "Past",
@@ -898,12 +898,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	marowak: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	marowakalola: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	marowakalolatotem: {
 		isNonstandard: "Past",
@@ -917,17 +917,17 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	hitmonlee: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	hitmonchan: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	hitmontop: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	lickitung: {
 		isNonstandard: "Past",
@@ -937,7 +937,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	lickilicky: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	koffing: {
 		isNonstandard: "Past",
@@ -947,12 +947,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	weezing: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	weezinggalar: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	rhyhorn: {
 		isNonstandard: "Past",
@@ -967,7 +967,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	rhyperior: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	happiny: {
 		isNonstandard: "Past",
@@ -982,7 +982,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	blissey: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	tangela: {
 		isNonstandard: "Past",
@@ -992,12 +992,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	tangrowth: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	kangaskhan: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	kangaskhanmega: {
 		tier: "UU",
@@ -1017,7 +1017,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	kingdra: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	goldeen: {
 		isNonstandard: "Past",
@@ -1027,7 +1027,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	seaking: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	staryu: {
 		isNonstandard: "Past",
@@ -1037,7 +1037,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	starmie: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	starmiemega: {
 		tier: "Uber",
@@ -1052,7 +1052,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	mrmime: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	mrmimegalar: {
 		isNonstandard: "Past",
@@ -1062,7 +1062,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	mrrime: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	scyther: {
 		isNonstandard: "Past",
@@ -1072,17 +1072,17 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	scizor: {
 		tier: "UU",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	scizormega: {
 		tier: "UU",
 		doublesTier: "(DOU)",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	kleavor: {
 		tier: "UU",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	smoochum: {
 		isNonstandard: "Past",
@@ -1092,7 +1092,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	jynx: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	elekid: {
 		isNonstandard: "Past",
@@ -1107,7 +1107,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	electivire: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	magby: {
 		isNonstandard: "Past",
@@ -1122,37 +1122,37 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	magmortar: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	pinsir: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	pinsirmega: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	tauros: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	taurospaldeacombat: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	taurospaldeablaze: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	taurospaldeaaqua: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	magikarp: {
 		isNonstandard: "Past",
@@ -1162,17 +1162,17 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	gyarados: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	gyaradosmega: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	lapras: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	laprasgmax: {
 		isNonstandard: "Past",
@@ -1181,7 +1181,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	ditto: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	eevee: {
 		isNonstandard: "Past",
@@ -1199,42 +1199,42 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	vaporeon: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	jolteon: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	flareon: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	espeon: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	umbreon: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	leafeon: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	glaceon: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	sylveon: {
 		tier: "UU",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	porygon: {
 		isNonstandard: "Past",
@@ -1249,7 +1249,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	porygonz: {
 		tier: "OU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	omanyte: {
 		isNonstandard: "Past",
@@ -1259,7 +1259,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	omastar: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	kabuto: {
 		isNonstandard: "Past",
@@ -1269,17 +1269,17 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	kabutops: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	aerodactyl: {
 		tier: "UU",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	aerodactylmega: {
 		tier: "UU",
 		doublesTier: "(DOU)",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	munchlax: {
 		isNonstandard: "Past",
@@ -1289,7 +1289,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	snorlax: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	snorlaxgmax: {
 		isNonstandard: "Past",
@@ -1298,12 +1298,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	articuno: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	articunogalar: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	zapdos: {
 		isNonstandard: "Past",
@@ -1313,12 +1313,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	zapdosgalar: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	moltres: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	moltresgalar: {
 		isNonstandard: "Past",
@@ -1338,12 +1338,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	dragonite: {
 		tier: "OU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	dragonitemega: {
 		tier: "(OU)",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	mewtwo: {
 		isNonstandard: "Past",
@@ -1363,7 +1363,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	mew: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	chikorita: {
 		isNonstandard: "Past",
@@ -1378,7 +1378,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	meganium: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	meganiummega: {
 		tier: "OU",
@@ -1398,12 +1398,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	typhlosion: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	typhlosionhisui: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	totodile: {
 		isNonstandard: "Past",
@@ -1418,12 +1418,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	feraligatr: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	feraligatrmega: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	sentret: {
 		isNonstandard: "Past",
@@ -1433,7 +1433,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	furret: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	hoothoot: {
 		isNonstandard: "Past",
@@ -1443,7 +1443,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	noctowl: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	ledyba: {
 		isNonstandard: "Past",
@@ -1453,7 +1453,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	ledian: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	spinarak: {
 		isNonstandard: "Past",
@@ -1463,7 +1463,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	ariados: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	chinchou: {
 		isNonstandard: "Past",
@@ -1473,7 +1473,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	lanturn: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	togepi: {
 		isNonstandard: "Past",
@@ -1488,7 +1488,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	togekiss: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	natu: {
 		isNonstandard: "Past",
@@ -1498,7 +1498,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	xatu: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	mareep: {
 		isNonstandard: "Past",
@@ -1513,12 +1513,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	ampharos: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	ampharosmega: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	azurill: {
 		isNonstandard: "Past",
@@ -1533,7 +1533,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	azumarill: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	bonsly: {
 		isNonstandard: "Past",
@@ -1543,7 +1543,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	sudowoodo: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	hoppip: {
 		isNonstandard: "Past",
@@ -1558,7 +1558,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	jumpluff: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	aipom: {
 		isNonstandard: "Past",
@@ -1568,7 +1568,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	ambipom: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	sunkern: {
 		isNonstandard: "Past",
@@ -1578,7 +1578,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	sunflora: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	yanma: {
 		isNonstandard: "Past",
@@ -1588,7 +1588,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	yanmega: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	wooper: {
 		isNonstandard: "Past",
@@ -1603,7 +1603,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	quagsire: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	murkrow: {
 		isNonstandard: "Past",
@@ -1613,7 +1613,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	honchkrow: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	misdreavus: {
 		isNonstandard: "Past",
@@ -1623,12 +1623,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	mismagius: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	unown: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	wynaut: {
 		isNonstandard: "Past",
@@ -1638,7 +1638,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	wobbuffet: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	girafarig: {
 		isNonstandard: "Past",
@@ -1648,7 +1648,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	farigiraf: {
 		tier: "UU",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	pineco: {
 		isNonstandard: "Past",
@@ -1658,7 +1658,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	forretress: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	dunsparce: {
 		isNonstandard: "Past",
@@ -1668,7 +1668,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	dudunsparce: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	dudunsparcethreesegment: {
 		isNonstandard: "Past",
@@ -1691,12 +1691,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	granbull: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	qwilfish: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	qwilfishhisui: {
 		isNonstandard: "Past",
@@ -1706,22 +1706,22 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	overqwil: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	shuckle: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	heracross: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	heracrossmega: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	sneasel: {
 		isNonstandard: "Past",
@@ -1736,7 +1736,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	weavile: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	sneasler: {
 		tier: "Uber",
@@ -1756,12 +1756,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	ursaluna: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	ursalunabloodmoon: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	slugma: {
 		isNonstandard: "Past",
@@ -1771,7 +1771,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	magcargo: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	swinub: {
 		isNonstandard: "Past",
@@ -1786,12 +1786,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	mamoswine: {
 		tier: "UU",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	corsola: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	corsolagalar: {
 		isNonstandard: "Past",
@@ -1801,7 +1801,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	cursola: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	remoraid: {
 		isNonstandard: "Past",
@@ -1811,12 +1811,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	octillery: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	delibird: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	mantyke: {
 		isNonstandard: "Past",
@@ -1826,17 +1826,17 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	mantine: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	skarmory: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	skarmorymega: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	houndour: {
 		isNonstandard: "Past",
@@ -1846,12 +1846,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	houndoom: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	houndoommega: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	phanpy: {
 		isNonstandard: "Past",
@@ -1861,7 +1861,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	donphan: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	stantler: {
 		isNonstandard: "Past",
@@ -1871,32 +1871,32 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	wyrdeer: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	smeargle: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	miltank: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	raikou: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	entei: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	suicune: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	larvitar: {
 		isNonstandard: "Past",
@@ -1916,7 +1916,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	tyranitarmega: {
 		tier: "UU",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "(OU)",
 	},
 	lugia: {
 		isNonstandard: "Past",
@@ -1931,7 +1931,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	celebi: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	treecko: {
 		isNonstandard: "Past",
@@ -1946,12 +1946,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	sceptile: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	sceptilemega: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	torchic: {
 		isNonstandard: "Past",
@@ -1966,7 +1966,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	blaziken: {
 		tier: "OU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	blazikenmega: {
 		tier: "Uber",
@@ -1986,12 +1986,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	swampert: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	swampertmega: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	poochyena: {
 		isNonstandard: "Past",
@@ -2001,7 +2001,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	mightyena: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	zigzagoon: {
 		isNonstandard: "Past",
@@ -2016,7 +2016,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	linoone: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	linoonegalar: {
 		isNonstandard: "Past",
@@ -2026,7 +2026,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	obstagoon: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	wurmple: {
 		isNonstandard: "Past",
@@ -2041,7 +2041,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	beautifly: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	cascoon: {
 		isNonstandard: "Past",
@@ -2051,7 +2051,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	dustox: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	lotad: {
 		isNonstandard: "Past",
@@ -2066,7 +2066,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	ludicolo: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	seedot: {
 		isNonstandard: "Past",
@@ -2081,7 +2081,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	shiftry: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	taillow: {
 		isNonstandard: "Past",
@@ -2091,7 +2091,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	swellow: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	wingull: {
 		isNonstandard: "Past",
@@ -2116,22 +2116,22 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	gardevoir: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	gardevoirmega: {
 		tier: "UUBL",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	gallade: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	gallademega: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	surskit: {
 		isNonstandard: "Past",
@@ -2141,7 +2141,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	masquerain: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	shroomish: {
 		isNonstandard: "Past",
@@ -2151,7 +2151,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	breloom: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	slakoth: {
 		isNonstandard: "Past",
@@ -2166,7 +2166,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	slaking: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	nincada: {
 		isNonstandard: "Past",
@@ -2176,12 +2176,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	ninjask: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	shedinja: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	whismur: {
 		isNonstandard: "Past",
@@ -2196,7 +2196,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	exploud: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	makuhita: {
 		isNonstandard: "Past",
@@ -2206,7 +2206,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	hariyama: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	nosepass: {
 		isNonstandard: "Past",
@@ -2216,7 +2216,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	probopass: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	skitty: {
 		isNonstandard: "Past",
@@ -2226,27 +2226,27 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	delcatty: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	sableye: {
 		tier: "UU",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	sableyemega: {
 		tier: "UU",
 		doublesTier: "(DOU)",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	mawile: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	mawilemega: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	aron: {
 		isNonstandard: "Past",
@@ -2261,12 +2261,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	aggron: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	aggronmega: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	meditite: {
 		isNonstandard: "Past",
@@ -2276,12 +2276,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	medicham: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	medichammega: {
 		tier: "UUBL",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	electrike: {
 		isNonstandard: "Past",
@@ -2291,32 +2291,32 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	manectric: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	manectricmega: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	plusle: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	minun: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	volbeat: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	illumise: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	budew: {
 		isNonstandard: "Past",
@@ -2331,7 +2331,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	roserade: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	gulpin: {
 		isNonstandard: "Past",
@@ -2341,7 +2341,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	swalot: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	carvanha: {
 		isNonstandard: "Past",
@@ -2351,12 +2351,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	sharpedo: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	sharpedomega: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	wailmer: {
 		isNonstandard: "Past",
@@ -2366,7 +2366,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	wailord: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	numel: {
 		isNonstandard: "Past",
@@ -2376,17 +2376,17 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	camerupt: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	cameruptmega: {
 		tier: "UU",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	torkoal: {
 		tier: "UU",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	spoink: {
 		isNonstandard: "Past",
@@ -2396,12 +2396,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	grumpig: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	spinda: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	trapinch: {
 		isNonstandard: "Past",
@@ -2416,7 +2416,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	flygon: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	cacnea: {
 		isNonstandard: "Past",
@@ -2426,7 +2426,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	cacturne: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	swablu: {
 		isNonstandard: "Past",
@@ -2436,12 +2436,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	altaria: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	altariamega: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	zangoose: {
 		tier: "OU",
@@ -2451,17 +2451,17 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	seviper: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	lunatone: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	solrock: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	barboach: {
 		isNonstandard: "Past",
@@ -2471,7 +2471,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	whiscash: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	corphish: {
 		isNonstandard: "Past",
@@ -2481,7 +2481,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	crawdaunt: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	baltoy: {
 		isNonstandard: "Past",
@@ -2491,7 +2491,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	claydol: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	lileep: {
 		isNonstandard: "Past",
@@ -2501,7 +2501,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	cradily: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	anorith: {
 		isNonstandard: "Past",
@@ -2511,7 +2511,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	armaldo: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	feebas: {
 		isNonstandard: "Past",
@@ -2521,12 +2521,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	milotic: {
 		tier: "UU",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	castform: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	castformsunny: {
 	},
@@ -2537,7 +2537,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	kecleon: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	shuppet: {
 		isNonstandard: "Past",
@@ -2547,12 +2547,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	banette: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	banettemega: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	duskull: {
 		isNonstandard: "Past",
@@ -2567,12 +2567,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	dusknoir: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	tropius: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	chingling: {
 		isNonstandard: "Past",
@@ -2582,22 +2582,22 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	chimecho: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	chimechomega: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	absol: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	absolmega: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	absolmegaz: {
 		tier: "OU",
@@ -2612,22 +2612,22 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	glalie: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	glaliemega: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	froslass: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	froslassmega: {
 		tier: "UUBL",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	spheal: {
 		isNonstandard: "Past",
@@ -2642,7 +2642,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	walrein: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	clamperl: {
 		isNonstandard: "Past",
@@ -2652,22 +2652,22 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	huntail: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	gorebyss: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	relicanth: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	luvdisc: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	bagon: {
 		isNonstandard: "Past",
@@ -2682,7 +2682,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	salamence: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	salamencemega: {
 		tier: "Uber",
@@ -2702,7 +2702,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	metagross: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	metagrossmega: {
 		tier: "UUBL",
@@ -2712,37 +2712,37 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	regirock: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	regice: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	registeel: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	latias: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	latiasmega: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	latios: {
 		tier: "OU",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	latiosmega: {
 		tier: "OU",
 		doublesTier: "(DOU)",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	kyogre: {
 		isNonstandard: "Past",
@@ -2777,7 +2777,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	jirachi: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	deoxys: {
 		isNonstandard: "Past",
@@ -2792,12 +2792,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	deoxysdefense: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	deoxysspeed: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	turtwig: {
 		isNonstandard: "Past",
@@ -2812,7 +2812,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	torterra: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	chimchar: {
 		isNonstandard: "Past",
@@ -2827,7 +2827,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	infernape: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	piplup: {
 		isNonstandard: "Past",
@@ -2842,7 +2842,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	empoleon: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	starly: {
 		isNonstandard: "Past",
@@ -2857,12 +2857,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	staraptor: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	staraptormega: {
 		tier: "UU",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	bidoof: {
 		isNonstandard: "Past",
@@ -2872,7 +2872,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	bibarel: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	kricketot: {
 		isNonstandard: "Past",
@@ -2882,7 +2882,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	kricketune: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	shinx: {
 		isNonstandard: "Past",
@@ -2897,7 +2897,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	luxray: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	cranidos: {
 		isNonstandard: "Past",
@@ -2907,7 +2907,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	rampardos: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	shieldon: {
 		isNonstandard: "Past",
@@ -2917,7 +2917,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	bastiodon: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	burmy: {
 		isNonstandard: "Past",
@@ -2927,22 +2927,22 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	wormadam: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	wormadamsandy: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	wormadamtrash: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	mothim: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	combee: {
 		isNonstandard: "Past",
@@ -2952,12 +2952,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	vespiquen: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	pachirisu: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	buizel: {
 		isNonstandard: "Past",
@@ -2967,7 +2967,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	floatzel: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	cherubi: {
 		isNonstandard: "Past",
@@ -2977,7 +2977,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	cherrim: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	cherrimsunshine: {
 		isNonstandard: "Past",
@@ -2990,7 +2990,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	gastrodon: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	drifloon: {
 		isNonstandard: "Past",
@@ -3000,7 +3000,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	drifblim: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	buneary: {
 		isNonstandard: "Past",
@@ -3010,12 +3010,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	lopunny: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	lopunnymega: {
 		tier: "UUBL",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	glameow: {
 		isNonstandard: "Past",
@@ -3025,7 +3025,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	purugly: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	stunky: {
 		isNonstandard: "Past",
@@ -3035,7 +3035,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	skuntank: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	bronzor: {
 		isNonstandard: "Past",
@@ -3045,17 +3045,17 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	bronzong: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	chatot: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	spiritomb: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	gible: {
 		isNonstandard: "Past",
@@ -3070,12 +3070,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	garchomp: {
 		tier: "OU",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	garchompmega: {
 		tier: "(OU)",
 		doublesTier: "(DOU)",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	garchompmegaz: {
 		tier: "OU",
@@ -3090,7 +3090,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	lucario: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	lucariomega: {
 		tier: "Uber",
@@ -3110,7 +3110,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	hippowdon: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	skorupi: {
 		isNonstandard: "Past",
@@ -3120,7 +3120,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	drapion: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	croagunk: {
 		isNonstandard: "Past",
@@ -3130,12 +3130,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	toxicroak: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	carnivine: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	finneon: {
 		isNonstandard: "Past",
@@ -3145,7 +3145,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	lumineon: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	snover: {
 		isNonstandard: "Past",
@@ -3155,57 +3155,57 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	abomasnow: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	abomasnowmega: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	rotom: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	rotomheat: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	rotomwash: {
 		tier: "OU",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	rotomfrost: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	rotomfan: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	rotommow: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	uxie: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	mesprit: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	azelf: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	dialga: {
 		isNonstandard: "Past",
@@ -3235,12 +3235,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	heatranmega: {
 		tier: "(OU)",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "(OU)",
 	},
 	regigigas: {
 		tier: "UU",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	giratina: {
 		isNonstandard: "Past",
@@ -3255,22 +3255,22 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	cresselia: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	phione: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	manaphy: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	darkrai: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	darkraimega: {
 		isNonstandard: "Future",
@@ -3279,7 +3279,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	shaymin: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	shayminsky: {
 		isNonstandard: "Past",
@@ -3345,7 +3345,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	victini: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	snivy: {
 		isNonstandard: "Past",
@@ -3360,7 +3360,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	serperior: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	tepig: {
 		isNonstandard: "Past",
@@ -3375,12 +3375,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	emboar: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	emboarmega: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	oshawott: {
 		isNonstandard: "Past",
@@ -3395,7 +3395,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	samurott: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	samurotthisui: {
 		tier: "OU",
@@ -3410,7 +3410,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	watchog: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	lillipup: {
 		isNonstandard: "Past",
@@ -3425,7 +3425,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	stoutland: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	purrloin: {
 		isNonstandard: "Past",
@@ -3435,7 +3435,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	liepard: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	pansage: {
 		isNonstandard: "Past",
@@ -3445,7 +3445,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	simisage: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	pansear: {
 		isNonstandard: "Past",
@@ -3455,7 +3455,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	simisear: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	panpour: {
 		isNonstandard: "Past",
@@ -3465,7 +3465,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	simipour: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	munna: {
 		isNonstandard: "Past",
@@ -3475,7 +3475,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	musharna: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	pidove: {
 		isNonstandard: "Past",
@@ -3490,7 +3490,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	unfezant: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	blitzle: {
 		isNonstandard: "Past",
@@ -3500,7 +3500,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	zebstrika: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	roggenrola: {
 		isNonstandard: "Past",
@@ -3515,7 +3515,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	gigalith: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	woobat: {
 		isNonstandard: "Past",
@@ -3525,7 +3525,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	swoobat: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	drilbur: {
 		isNonstandard: "Past",
@@ -3535,22 +3535,22 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	excadrill: {
 		tier: "OU",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	excadrillmega: {
 		tier: "(OU)",
 		doublesTier: "(DOU)",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	audino: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	audinomega: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	timburr: {
 		isNonstandard: "Past",
@@ -3565,7 +3565,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	conkeldurr: {
 		tier: "UU",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	tympole: {
 		isNonstandard: "Past",
@@ -3580,17 +3580,17 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	seismitoad: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	throh: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	sawk: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	sewaddle: {
 		isNonstandard: "Past",
@@ -3605,7 +3605,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	leavanny: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	venipede: {
 		isNonstandard: "Past",
@@ -3620,12 +3620,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	scolipede: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	scolipedemega: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	cottonee: {
 		isNonstandard: "Past",
@@ -3635,7 +3635,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	whimsicott: {
 		tier: "UU",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	petilil: {
 		isNonstandard: "Past",
@@ -3645,17 +3645,17 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	lilligant: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	lilliganthisui: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	basculin: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	basculinbluestriped: {
 		isNonstandard: "Past",
@@ -3667,12 +3667,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	basculegion: {
 		tier: "UU",
 		doublesTier: "DUber",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	basculegionf: {
 		tier: "UU",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	sandile: {
 		isNonstandard: "Past",
@@ -3687,7 +3687,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	krookodile: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	darumaka: {
 		isNonstandard: "Past",
@@ -3702,7 +3702,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	darmanitan: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	darmanitanzen: {
 		isNonstandard: "Past",
@@ -3718,7 +3718,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	maractus: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	dwebble: {
 		isNonstandard: "Past",
@@ -3728,7 +3728,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	crustle: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	scraggy: {
 		isNonstandard: "Past",
@@ -3738,17 +3738,17 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	scrafty: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	scraftymega: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	sigilyph: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	yamask: {
 		isNonstandard: "Past",
@@ -3763,12 +3763,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	cofagrigus: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	runerigus: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	tirtouga: {
 		isNonstandard: "Past",
@@ -3778,7 +3778,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	carracosta: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	archen: {
 		isNonstandard: "Past",
@@ -3788,7 +3788,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	archeops: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	trubbish: {
 		isNonstandard: "Past",
@@ -3798,7 +3798,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	garbodor: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	garbodorgmax: {
 		isNonstandard: "Past",
@@ -3817,12 +3817,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	zoroark: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	zoroarkhisui: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	minccino: {
 		isNonstandard: "Past",
@@ -3832,7 +3832,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	cinccino: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	gothita: {
 		isNonstandard: "Past",
@@ -3847,7 +3847,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	gothitelle: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	solosis: {
 		isNonstandard: "Past",
@@ -3862,7 +3862,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	reuniclus: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	ducklett: {
 		isNonstandard: "Past",
@@ -3872,7 +3872,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	swanna: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	vanillite: {
 		isNonstandard: "Past",
@@ -3887,7 +3887,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	vanilluxe: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	deerling: {
 		isNonstandard: "Past",
@@ -3897,12 +3897,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	sawsbuck: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	emolga: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	karrablast: {
 		isNonstandard: "Past",
@@ -3912,7 +3912,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	escavalier: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	foongus: {
 		isNonstandard: "Past",
@@ -3922,7 +3922,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	amoonguss: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	frillish: {
 		isNonstandard: "Past",
@@ -3932,7 +3932,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	jellicent: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	alomomola: {
 		isNonstandard: "Past",
@@ -3947,7 +3947,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	galvantula: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	ferroseed: {
 		isNonstandard: "Past",
@@ -3972,7 +3972,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	klinklang: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	tynamo: {
 		isNonstandard: "Past",
@@ -3987,12 +3987,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	eelektross: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	eelektrossmega: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	elgyem: {
 		isNonstandard: "Past",
@@ -4002,7 +4002,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	beheeyem: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	litwick: {
 		isNonstandard: "Past",
@@ -4017,12 +4017,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	chandelure: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	chandeluremega: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	axew: {
 		isNonstandard: "Past",
@@ -4037,7 +4037,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	haxorus: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	cubchoo: {
 		isNonstandard: "Past",
@@ -4047,12 +4047,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	beartic: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	cryogonal: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	shelmet: {
 		isNonstandard: "Past",
@@ -4062,17 +4062,17 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	accelgor: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	stunfisk: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	stunfiskgalar: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	mienfoo: {
 		isNonstandard: "Past",
@@ -4082,12 +4082,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	mienshao: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	druddigon: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	golett: {
 		isNonstandard: "Past",
@@ -4097,12 +4097,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	golurk: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	golurkmega: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	pawniard: {
 		isNonstandard: "Past",
@@ -4117,7 +4117,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	bouffalant: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	rufflet: {
 		isNonstandard: "Past",
@@ -4127,12 +4127,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	braviary: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	braviaryhisui: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	vullaby: {
 		isNonstandard: "Past",
@@ -4142,17 +4142,17 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	mandibuzz: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	heatmor: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	durant: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	deino: {
 		isNonstandard: "Past",
@@ -4167,7 +4167,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	hydreigon: {
 		tier: "OU",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	larvesta: {
 		isNonstandard: "Past",
@@ -4177,42 +4177,42 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	volcarona: {
 		tier: "OU",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	cobalion: {
 		tier: "OU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	terrakion: {
 		tier: "OU",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	virizion: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	tornadus: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	tornadustherian: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	thundurus: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	thundurustherian: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	reshiram: {
 		isNonstandard: "Past",
@@ -4237,7 +4237,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	kyurem: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	kyuremblack: {
 		isNonstandard: "Past",
@@ -4252,7 +4252,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	keldeo: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	keldeoresolute: {
 		isNonstandard: "Past",
@@ -4260,7 +4260,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	meloetta: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	genesect: {
 		isNonstandard: "Past",
@@ -4300,12 +4300,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	chesnaught: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	chesnaughtmega: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	fennekin: {
 		isNonstandard: "Past",
@@ -4320,12 +4320,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	delphox: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	delphoxmega: {
 		tier: "UU",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	froakie: {
 		isNonstandard: "Past",
@@ -4340,7 +4340,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	greninja: {
 		tier: "OU",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	greninjaash: {
 		isNonstandard: "Past",
@@ -4349,12 +4349,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	greninjabond: {
 		tier: "OU",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	greninjamega: {
 		tier: "(OU)",
 		doublesTier: "(DOU)",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	bunnelby: {
 		isNonstandard: "Past",
@@ -4364,7 +4364,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	diggersby: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	fletchling: {
 		isNonstandard: "Past",
@@ -4379,7 +4379,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	talonflame: {
 		tier: "UU",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	scatterbug: {
 		isNonstandard: "Past",
@@ -4394,7 +4394,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	vivillon: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	litleo: {
 		isNonstandard: "Past",
@@ -4404,12 +4404,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	pyroar: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	pyroarmega: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	flabebe: {
 		isNonstandard: "Past",
@@ -4424,17 +4424,17 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	floetteeternal: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	floettemega: {
 		tier: "UUBL",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	florges: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	skiddo: {
 		isNonstandard: "Past",
@@ -4444,7 +4444,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	gogoat: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	pancham: {
 		isNonstandard: "Past",
@@ -4454,12 +4454,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	pangoro: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	furfrou: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	espurr: {
 		isNonstandard: "Past",
@@ -4469,17 +4469,17 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	meowstic: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	meowsticmmega: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	meowsticfmega: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	honedge: {
 		isNonstandard: "Past",
@@ -4506,7 +4506,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	aromatisse: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	swirlix: {
 		isNonstandard: "Past",
@@ -4516,7 +4516,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	slurpuff: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	inkay: {
 		isNonstandard: "Past",
@@ -4526,12 +4526,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	malamar: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	malamarmega: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	binacle: {
 		isNonstandard: "Past",
@@ -4541,12 +4541,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	barbaracle: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	barbaraclemega: {
 		tier: "UUBL",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	skrelp: {
 		isNonstandard: "Past",
@@ -4556,7 +4556,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	dragalge: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	dragalgemega: {
 		tier: "UU",
@@ -4571,7 +4571,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	clawitzer: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	helioptile: {
 		isNonstandard: "Past",
@@ -4581,7 +4581,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	heliolisk: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	tyrunt: {
 		isNonstandard: "Past",
@@ -4591,7 +4591,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	tyrantrum: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	amaura: {
 		isNonstandard: "Past",
@@ -4601,27 +4601,27 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	aurorus: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	hawlucha: {
 		tier: "OU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	hawluchamega: {
 		tier: "(OU)",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	dedenne: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	carbink: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	goomy: {
 		isNonstandard: "Past",
@@ -4641,17 +4641,17 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	goodra: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	goodrahisui: {
 		tier: "UU",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	klefki: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	phantump: {
 		isNonstandard: "Past",
@@ -4661,7 +4661,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	trevenant: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	pumpkaboo: {
 		isNonstandard: "Past",
@@ -4683,22 +4683,22 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	gourgeist: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	gourgeistsmall: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	gourgeistlarge: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	gourgeistsuper: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	bergmite: {
 		isNonstandard: "Past",
@@ -4708,12 +4708,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	avalugg: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	avalugghisui: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	noibat: {
 		isNonstandard: "Past",
@@ -4723,7 +4723,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	noivern: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	xerneas: {
 		isNonstandard: "Past",
@@ -4747,7 +4747,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	zygarde10: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	zygardecomplete: {
 		isNonstandard: "Past",
@@ -4761,27 +4761,27 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	diancie: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	dianciemega: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	hoopa: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	hoopaunbound: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	volcanion: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	rowlet: {
 		isNonstandard: "Past",
@@ -4796,12 +4796,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	decidueye: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	decidueyehisui: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	litten: {
 		isNonstandard: "Past",
@@ -4816,7 +4816,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	incineroar: {
 		tier: "UU",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	popplio: {
 		isNonstandard: "Past",
@@ -4831,7 +4831,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	primarina: {
 		tier: "OU",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	pikipek: {
 		isNonstandard: "Past",
@@ -4846,7 +4846,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	toucannon: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	yungoos: {
 		isNonstandard: "Past",
@@ -4856,7 +4856,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	gumshoos: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	gumshoostotem: {
 		isNonstandard: "Past",
@@ -4875,7 +4875,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	vikavolt: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	vikavolttotem: {
 		isNonstandard: "Past",
@@ -4889,32 +4889,32 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	crabominable: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	crabominablemega: {
 		tier: "UU",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	oricorio: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	oricoriopompom: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	oricoriopau: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	oricoriosensu: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	cutiefly: {
 		isNonstandard: "Past",
@@ -4924,7 +4924,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	ribombee: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	ribombeetotem: {
 		isNonstandard: "Past",
@@ -4943,22 +4943,22 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	lycanroc: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	lycanrocmidnight: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	lycanrocdusk: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	wishiwashi: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	wishiwashischool: {
 		isNonstandard: "Past",
@@ -4971,7 +4971,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	toxapex: {
 		tier: "OU",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	mudbray: {
 		isNonstandard: "Past",
@@ -4981,7 +4981,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	mudsdale: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	dewpider: {
 		isNonstandard: "Past",
@@ -4991,7 +4991,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	araquanid: {
 		tier: "OU",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	araquanidtotem: {
 		isNonstandard: "Past",
@@ -5005,7 +5005,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	lurantis: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	lurantistotem: {
 		isNonstandard: "Past",
@@ -5019,7 +5019,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	shiinotic: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	salandit: {
 		isNonstandard: "Past",
@@ -5029,7 +5029,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	salazzle: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	salazzletotem: {
 		isNonstandard: "Past",
@@ -5043,7 +5043,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	bewear: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	bounsweet: {
 		isNonstandard: "Past",
@@ -5058,22 +5058,22 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	tsareena: {
 		tier: "UU",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	comfey: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	oranguru: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	passimian: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	wimpod: {
 		isNonstandard: "Past",
@@ -5083,7 +5083,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	golisopod: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	golisopodmega: {
 		tier: "OU",
@@ -5098,12 +5098,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	palossand: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	pyukumuku: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	typenull: {
 		isNonstandard: "Past",
@@ -5113,112 +5113,112 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	silvally: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	silvallybug: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	silvallydark: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	silvallydragon: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	silvallyelectric: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	silvallyfairy: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	silvallyfighting: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	silvallyfire: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	silvallyflying: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	silvallyghost: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	silvallygrass: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	silvallyground: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	silvallyice: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	silvallypoison: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	silvallypsychic: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	silvallyrock: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	silvallysteel: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	silvallywater: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	minior: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	komala: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	turtonator: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	togedemaru: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	togedemarutotem: {
 		isNonstandard: "Past",
@@ -5227,7 +5227,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	mimikyu: {
 		tier: "UU",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	mimikyutotem: {
 		isNonstandard: "Past",
@@ -5240,22 +5240,22 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	bruxish: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	drampa: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	drampamega: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	dhelmise: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	jangmoo: {
 		isNonstandard: "Past",
@@ -5270,7 +5270,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	kommoo: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	kommoototem: {
 		isNonstandard: "Past",
@@ -5289,12 +5289,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	tapubulu: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	tapufini: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	cosmog: {
 		isNonstandard: "Past",
@@ -5319,12 +5319,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	nihilego: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	buzzwole: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	pheromosa: {
 		isNonstandard: "Past",
@@ -5334,27 +5334,27 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	xurkitree: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	celesteela: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	kartana: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	guzzlord: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	necrozma: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	necrozmaduskmane: {
 		isNonstandard: "Past",
@@ -5405,17 +5405,17 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	stakataka: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	blacephalon: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	zeraora: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	zeraoramega: {
 		isNonstandard: "Future",
@@ -5424,12 +5424,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	meltan: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	melmetal: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	melmetalgmax: {
 		isNonstandard: "Past",
@@ -5448,7 +5448,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	rillaboom: {
 		tier: "OU",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	rillaboomgmax: {
 		isNonstandard: "Past",
@@ -5467,7 +5467,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	cinderace: {
 		tier: "OU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	cinderacegmax: {
 		isNonstandard: "Past",
@@ -5486,7 +5486,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	inteleon: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	inteleongmax: {
 		isNonstandard: "Past",
@@ -5500,7 +5500,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	greedent: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	rookidee: {
 		isNonstandard: "Past",
@@ -5515,7 +5515,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	corviknight: {
 		tier: "OU",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	corviknightgmax: {
 		isNonstandard: "Past",
@@ -5534,7 +5534,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	orbeetle: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	orbeetlegmax: {
 		isNonstandard: "Past",
@@ -5548,7 +5548,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	thievul: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	gossifleur: {
 		isNonstandard: "Past",
@@ -5558,7 +5558,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	eldegoss: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	wooloo: {
 		isNonstandard: "Past",
@@ -5568,7 +5568,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	dubwool: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	chewtle: {
 		isNonstandard: "Past",
@@ -5578,7 +5578,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	drednaw: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	drednawgmax: {
 		isNonstandard: "Past",
@@ -5592,7 +5592,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	boltund: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	rolycoly: {
 		isNonstandard: "Past",
@@ -5607,7 +5607,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	coalossal: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	coalossalgmax: {
 		isNonstandard: "Past",
@@ -5621,7 +5621,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	flapple: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	flapplegmax: {
 		isNonstandard: "Past",
@@ -5630,7 +5630,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	appletun: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	appletungmax: {
 		isNonstandard: "Past",
@@ -5649,7 +5649,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	sandaconda: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	sandacondagmax: {
 		isNonstandard: "Past",
@@ -5658,7 +5658,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	cramorant: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	arrokuda: {
 		isNonstandard: "Past",
@@ -5668,7 +5668,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	barraskewda: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	toxel: {
 		isNonstandard: "Past",
@@ -5678,7 +5678,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	toxtricity: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	toxtricitylowkey: {
 	},
@@ -5698,7 +5698,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	centiskorch: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	centiskorchgmax: {
 		isNonstandard: "Past",
@@ -5712,7 +5712,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	grapploct: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	sinistea: {
 		isNonstandard: "Past",
@@ -5726,7 +5726,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	polteageist: {
 		tier: "UUBL",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	hatenna: {
 		isNonstandard: "Past",
@@ -5760,7 +5760,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	grimmsnarl: {
 		tier: "UU",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	grimmsnarlgmax: {
 		isNonstandard: "Past",
@@ -5774,7 +5774,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	alcremie: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	alcremiegmax: {
 		isNonstandard: "Past",
@@ -5783,17 +5783,17 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	falinks: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	falinksmega: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	pincurchin: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	snom: {
 		isNonstandard: "Past",
@@ -5803,32 +5803,32 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	frosmoth: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	stonjourner: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	eiscue: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	indeedee: {
 		tier: "UU",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	indeedeef: {
 		tier: "UU",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	morpeko: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	cufant: {
 		isNonstandard: "Past",
@@ -5838,7 +5838,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	copperajah: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	copperajahgmax: {
 		isNonstandard: "Past",
@@ -5847,12 +5847,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	dracozolt: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	arctozolt: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	dracovish: {
 		isNonstandard: "Past",
@@ -5862,7 +5862,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	arctovish: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	duraludon: {
 		isNonstandard: "Past",
@@ -5901,7 +5901,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	zamazenta: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	zamazentacrowned: {
 		isNonstandard: "Past",
@@ -5930,7 +5930,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	urshifurapidstrike: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	urshifugmax: {
 		isNonstandard: "Past",
@@ -5943,7 +5943,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	zarude: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	zarudedada: {
 		isNonstandard: "Past",
@@ -5951,17 +5951,17 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	regieleki: {
 		tier: "OU",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	regidrago: {
 		tier: "UU",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	glastrier: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	spectrier: {
 		isNonstandard: "Past",
@@ -5971,7 +5971,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	calyrex: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	calyrexice: {
 		isNonstandard: "Past",
@@ -5986,12 +5986,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	enamorus: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	enamorustherian: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	sprigatito: {
 		isNonstandard: "Past",
@@ -6006,7 +6006,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	meowscarada: {
 		tier: "OU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	fuecoco: {
 		isNonstandard: "Past",
@@ -6021,7 +6021,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	skeledirge: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	quaxly: {
 		isNonstandard: "Past",
@@ -6036,7 +6036,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	quaquaval: {
 		tier: "OU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	lechonk: {
 		isNonstandard: "Past",
@@ -6046,12 +6046,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	oinkologne: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	oinkolognef: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	tarountula: {
 		isNonstandard: "Past",
@@ -6061,7 +6061,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	spidops: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	nymble: {
 		isNonstandard: "Past",
@@ -6071,7 +6071,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	lokix: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	rellor: {
 		isNonstandard: "Past",
@@ -6081,7 +6081,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	rabsca: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	greavard: {
 		isNonstandard: "Past",
@@ -6091,7 +6091,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	houndstone: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	flittle: {
 		isNonstandard: "Past",
@@ -6101,7 +6101,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	espathra: {
 		tier: "UUBL",
 		doublesTier: "DUber",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	wiglett: {
 		isNonstandard: "Past",
@@ -6111,17 +6111,17 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	wugtrio: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	dondozo: {
 		tier: "OU",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	veluza: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	finizen: {
 		isNonstandard: "Past",
@@ -6146,7 +6146,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	arboliva: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	capsakid: {
 		isNonstandard: "Past",
@@ -6156,12 +6156,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	scovillain: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	scovillainmega: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	tadbulb: {
 		isNonstandard: "Past",
@@ -6171,7 +6171,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	bellibolt: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	varoom: {
 		isNonstandard: "Past",
@@ -6181,12 +6181,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	revavroom: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	orthworm: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	tandemaus: {
 		isNonstandard: "Past",
@@ -6196,7 +6196,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	maushold: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	cetoddle: {
 		isNonstandard: "Past",
@@ -6206,7 +6206,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	cetitan: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	frigibax: {
 		isNonstandard: "Past",
@@ -6231,7 +6231,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	tatsugiri: {
 		tier: "UU",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	tatsugiridroopy: {
 	},
@@ -6255,7 +6255,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	cyclizar: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	pawmi: {
 		isNonstandard: "Past",
@@ -6270,7 +6270,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	pawmot: {
 		tier: "OU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	wattrel: {
 		isNonstandard: "Past",
@@ -6280,17 +6280,17 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	kilowattrel: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	bombirdier: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	squawkabilly: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	squawkabillyblue: {
 	},
@@ -6301,12 +6301,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	flamigo: {
 		tier: "UU",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	klawf: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	nacli: {
 		isNonstandard: "Past",
@@ -6321,7 +6321,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	garganacl: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	glimmet: {
 		isNonstandard: "Past",
@@ -6331,12 +6331,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	glimmora: {
 		tier: "OU",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	glimmoramega: {
 		tier: "(OU)",
 		doublesTier: "(DOU)",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	shroodle: {
 		isNonstandard: "Past",
@@ -6346,7 +6346,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	grafaiai: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	fidough: {
 		isNonstandard: "Past",
@@ -6356,7 +6356,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	dachsbun: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	maschiff: {
 		isNonstandard: "Past",
@@ -6366,7 +6366,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	mabosstiff: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	bramblin: {
 		isNonstandard: "Past",
@@ -6376,7 +6376,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	brambleghast: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	gimmighoul: {
 		isNonstandard: "Past",
@@ -6401,17 +6401,17 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	brutebonnet: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	sandyshocks: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	screamtail: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	fluttermane: {
 		isNonstandard: "Past",
@@ -6421,7 +6421,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	slitherwing: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	roaringmoon: {
 		isNonstandard: "Past",
@@ -6436,22 +6436,22 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	ironmoth: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	ironhands: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	ironjugulis: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	ironthorns: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	ironbundle: {
 		isNonstandard: "Past",
@@ -6461,7 +6461,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	ironvaliant: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	tinglu: {
 		isNonstandard: "Past",
@@ -6476,7 +6476,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	wochien: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	chiyu: {
 		isNonstandard: "Past",
@@ -6506,7 +6506,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	tinkaton: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	charcadet: {
 		isNonstandard: "Past",
@@ -6516,12 +6516,12 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	armarouge: {
 		tier: "UU",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	ceruledge: {
 		tier: "OU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	toedscool: {
 		isNonstandard: "Past",
@@ -6531,7 +6531,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	toedscruel: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	kingambit: {
 		tier: "OU",
@@ -6556,7 +6556,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	ironleaves: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	poltchageist: {
 		isNonstandard: "Past",
@@ -6570,27 +6570,27 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	sinistcha: {
 		tier: "UU",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	okidogi: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	munkidori: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	fezandipiti: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	ogerpon: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	ogerponwellspring: {
 		isNonstandard: "Past",
@@ -6605,17 +6605,17 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	ogerponcornerstone: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	archaludon: {
 		tier: "OU",
 		doublesTier: "DUber",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	hydrapple: {
 		tier: "UU",
 		doublesTier: "DUU",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	gougingfire: {
 		isNonstandard: "Past",
@@ -6625,17 +6625,17 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	ragingbolt: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	ironboulder: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	ironcrown: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 	terapagos: {
 		isNonstandard: "Past",
@@ -6650,6 +6650,6 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	pecharunt: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "OU",
+		natDexTier: "UU",
 	},
 };
